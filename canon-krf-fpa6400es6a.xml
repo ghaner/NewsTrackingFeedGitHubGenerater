@@ -6,7 +6,7 @@
     <atom:link href="https://ghaner.github.io/NewsTrackingFeedGitHubGenerater/canon-krf-fpa6400es6a.xml" rel="self" type="application/rss+xml"/>
     <description>追踪「佳能于2026年11月10日宣布12月上旬发售面向存储和逻辑芯片的KrF扫描式光刻机FPA-6400ES6a」这一事件的全部进展：官方参数（400片/小时、4.0nm套刻精度、700μm翘曲）、技术解读（不走EUV、套刻精度≠制程节点）、国产设备对照，以及A股光刻机与光学元件板块的股价走势影响。每个条目对应时间轴上的一个进展节点，含关键数据与来源链接。来源数据由 GitHub Actions 每小时增量更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 28 Nov 2026 14:49:59 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 21:58:07 +0000</lastBuildDate>
     <ttl>60</ttl>
     <item>
       <title>[2026-11-28] 4k短片与动态抓拍万元内轻量全画幅佳能r8markii</title>
@@ -33,12 +33,20 @@
       <description><![CDATA[<div><p><b>半导体重要动态neocloud融资收紧佳能重返arf与spacex卫星数据中心</b>　<span>2026-11-28</span></p><p>半导体重要动态：Neocloud融资收紧、佳能重返ArF与SpaceX卫星数据中心 富途牛牛</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://news.futunn.com/post/1005899607/key-developments-in-semiconductors-tightened-financing-for-neoclouds-canon-s</p></div>]]></description>
     </item>
     <item>
-      <title>[2026-11-27] 佳能新品发布推迟至27年初大量机身镜头排队登场</title>
-      <link>https://news.mydrivers.com/1/1169/1169223.htm</link>
-      <guid isPermaLink="false">https://news.mydrivers.com/1/1169/1169223.htm#n_abb8b462d7b8</guid>
-      <pubDate>Fri, 27 Nov 2026 21:47:00 +0800</pubDate>
+      <title>[2026-11-28] 完美最新地址携手佳能开启智能影像时代</title>
+      <link>https://www.laoyaoba.com/wiki37123952.shtml</link>
+      <guid isPermaLink="false">https://www.laoyaoba.com/wiki37123952.shtml#n_d3d39cfa2ecc</guid>
+      <pubDate>Sat, 28 Nov 2026 02:53:25 +0800</pubDate>
       <category>事件进展</category>
-      <description><![CDATA[<div><p><b>佳能新品发布推迟至27年初大量机身镜头排队登场</b>　<span>2026-11-27</span></p><p>佳能新品发布推迟至27年初 大量机身镜头排队登场 驱动之家</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://news.mydrivers.com/1/1169/1169223.htm</p></div>]]></description>
+      <description><![CDATA[<div><p><b>完美最新地址携手佳能开启智能影像时代</b>　<span>2026-11-28</span></p><p>完美最新地址携手佳能，开启智能影像时代 集微网</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://www.laoyaoba.com/wiki37123952.shtml</p></div>]]></description>
+    </item>
+    <item>
+      <title>[2026-11-27] 佳能新品发布推迟至27年初大量机身镜头排队登场</title>
+      <link>https://finance.sina.com.cn/tech/discovery/2026-11-27/doc-inkaewtz3077620.shtml</link>
+      <guid isPermaLink="false">https://finance.sina.com.cn/tech/discovery/2026-11-27/doc-inkaewtz3077620.shtml#n_abb8b462d7b8</guid>
+      <pubDate>Fri, 27 Nov 2026 21:34:55 +0800</pubDate>
+      <category>事件进展</category>
+      <description><![CDATA[<div><p><b>佳能新品发布推迟至27年初大量机身镜头排队登场</b>　<span>2026-11-27</span></p><p>佳能新品发布推迟至27年初 大量机身镜头排队登场 新浪财经</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://finance.sina.com.cn/tech/discovery/2026-11-27/doc-inkaewtz3077620.shtml</p></div>]]></description>
     </item>
     <item>
       <title>[2026-11-27] 佳能时隔24年重返半导体arf光刻机市场</title>
@@ -74,11 +82,11 @@
     </item>
     <item>
       <title>[2026-11-27] 佳能再推arf干式扫描式光刻机新品</title>
-      <link>https://m.sohu.com/a/1107183477_121487107?scm\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334</link>
-      <guid isPermaLink="false">https://m.sohu.com/a/1107183477_121487107?scm\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334#n_0fcc28d3dc19</guid>
+      <link>https://www.sohu.com/a/1107183477_121487107</link>
+      <guid isPermaLink="false">https://www.sohu.com/a/1107183477_121487107#n_0fcc28d3dc19</guid>
       <pubDate>Fri, 27 Nov 2026 14:37:00 +0800</pubDate>
       <category>事件进展</category>
-      <description><![CDATA[<div><p><b>佳能再推arf干式扫描式光刻机新品</b>　<span>2026-11-27</span></p><p>佳能再推ArF干式扫描式光刻机新品！ Sohu</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://m.sohu.com/a/1107183477_121487107?scm\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334</p></div>]]></description>
+      <description><![CDATA[<div><p><b>佳能再推arf干式扫描式光刻机新品</b>　<span>2026-11-27</span></p><p>佳能再推ArF干式扫描式光刻机新品！ Sohu</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://www.sohu.com/a/1107183477_121487107</p></div>]]></description>
     </item>
     <item>
       <title>[2026-11-27] 行业财报三星电子苹果索尼松下佳能惠而浦等全球16大电子家电影像企业2026年第三季度业绩汇总电子工程专辑eetimeschina</title>

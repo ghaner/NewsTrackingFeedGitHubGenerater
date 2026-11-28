@@ -210,6 +210,13 @@
       "conflict_nodes": 1,
       "article_count": 90,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-11-29T05:58:07.174889+08:00",
+      "node_count": 88,
+      "conflict_nodes": 1,
+      "article_count": 91,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -1829,7 +1836,7 @@
       "conflict": false,
       "confidence": 0.6,
       "sources": [
-        "https://m.sohu.com/a/1107183477_121487107?scm\\\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+        "https://www.sohu.com/a/1107183477_121487107"
       ],
       "article_count": 1
     },
@@ -1896,15 +1903,30 @@
     {
       "node_id": "n_abb8b462d7b8",
       "event_label": "佳能新品发布推迟至27年初大量机身镜头排队登场",
-      "timestamp_local": "2026-11-27T21:47:00+08:00",
-      "timestamp_utc": "2026-11-27T13:47:00+00:00",
-      "timestamp_sort": 1795787220.0,
-      "summary": "佳能新品发布推迟至27年初 大量机身镜头排队登场 驱动之家",
+      "timestamp_local": "2026-11-27T21:34:55+08:00",
+      "timestamp_utc": "2026-11-27T13:34:55+00:00",
+      "timestamp_sort": 1795786495.0,
+      "summary": "佳能新品发布推迟至27年初 大量机身镜头排队登场 新浪财经",
       "facts": {},
       "conflict": false,
       "confidence": 0.6,
       "sources": [
-        "https://news.mydrivers.com/1/1169/1169223.htm"
+        "https://finance.sina.com.cn/tech/discovery/2026-11-27/doc-inkaewtz3077620.shtml"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_d3d39cfa2ecc",
+      "event_label": "完美最新地址携手佳能开启智能影像时代",
+      "timestamp_local": "2026-11-28T02:53:25+08:00",
+      "timestamp_utc": "2026-11-27T18:53:25+00:00",
+      "timestamp_sort": 1795805605.0,
+      "summary": "完美最新地址携手佳能，开启智能影像时代 集微网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://www.laoyaoba.com/wiki37123952.shtml"
       ],
       "article_count": 1
     },
@@ -1954,11 +1976,11 @@
       "article_count": 1
     }
   ],
-  "updated_at": "2026-11-28T22:49:58.349905+08:00",
+  "updated_at": "2026-11-29T05:58:07.174889+08:00",
   "last_stats": {
-    "node_count": 87,
+    "node_count": 88,
     "conflict_nodes": 1,
-    "article_count": 90
+    "article_count": 91
   },
-  "articles_fingerprint": "1fac868bb7a1a14a"
+  "articles_fingerprint": "73bd22be8776b112"
 }
