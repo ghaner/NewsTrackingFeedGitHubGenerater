@@ -266,6 +266,13 @@
       "conflict_nodes": 1,
       "article_count": 69,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-11-30T03:45:34.520402+08:00",
+      "node_count": 69,
+      "conflict_nodes": 1,
+      "article_count": 70,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -1901,21 +1908,6 @@
       "article_count": 1
     },
     {
-      "node_id": "n_b00d11062117",
-      "event_label": "海外短剧93收入归中国厂商为什么做剧的没赚到钱",
-      "timestamp_local": "2026-11-27T18:00:02+08:00",
-      "timestamp_utc": "2026-11-27T10:00:02+00:00",
-      "timestamp_sort": 1795773602.0,
-      "summary": "海外短剧93%收入归中国厂商，为什么做剧的没赚到钱？ 白鲸出海",
-      "facts": {},
-      "conflict": false,
-      "confidence": 0.6,
-      "sources": [
-        "https://www.baijing.cn/article/57539"
-      ],
-      "article_count": 1
-    },
-    {
       "node_id": "n_784b199c276a",
       "event_label": "订单增长50倍广州打造ai短剧出海好莱坞",
       "timestamp_local": "2026-11-27T18:52:36+08:00",
@@ -1927,6 +1919,21 @@
       "confidence": 0.6,
       "sources": [
         "https://finance.eastmoney.com/a/202611273942021985.html"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_b00d11062117",
+      "event_label": "海外短剧93收入归中国厂商为什么做剧的没赚到钱",
+      "timestamp_local": "2026-11-28T03:17:44+08:00",
+      "timestamp_utc": "2026-11-27T19:17:44+00:00",
+      "timestamp_sort": 1795807064.0,
+      "summary": "海外短剧93%收入归中国厂商，为什么做剧的没赚到钱？ 白鲸出海",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://www.baijing.cn/article/57539"
       ],
       "article_count": 1
     },
@@ -1944,13 +1951,28 @@
         "https://www.cn3x.com.cn/article/202611/28/c991720.html"
       ],
       "article_count": 1
+    },
+    {
+      "node_id": "n_477db7bda45f",
+      "event_label": "南威软件海外短剧版图再扩16国苹果应用商店上线谷歌覆盖169国googleplay印度出海东南亚新西兰手机新浪网",
+      "timestamp_local": "2026-11-29T18:01:31+08:00",
+      "timestamp_utc": "2026-11-29T10:01:31+00:00",
+      "timestamp_sort": 1795946491.0,
+      "summary": "南威软件海外短剧版图再扩，16国苹果应用商店上线，谷歌覆盖169国|Google Play|印度|出海|东南亚|新西兰_手机新浪网 新浪财经",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://finance.sina.cn/2026-11-29/detail-inkakyke4116354.d.html?vt\\\\u003d4"
+      ],
+      "article_count": 1
     }
   ],
-  "updated_at": "2026-11-28T22:49:58.492021+08:00",
+  "updated_at": "2026-11-30T03:45:34.520402+08:00",
   "last_stats": {
-    "node_count": 68,
+    "node_count": 69,
     "conflict_nodes": 1,
-    "article_count": 69
+    "article_count": 70
   },
-  "articles_fingerprint": "6fbacc0981fa6a3b"
+  "articles_fingerprint": "5c8f9c1030ecbd31"
 }
