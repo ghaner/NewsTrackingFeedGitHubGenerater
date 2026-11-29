@@ -217,6 +217,13 @@
       "conflict_nodes": 1,
       "article_count": 91,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-11-29T10:51:50.003304+08:00",
+      "node_count": 89,
+      "conflict_nodes": 1,
+      "article_count": 92,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -1903,15 +1910,15 @@
     {
       "node_id": "n_abb8b462d7b8",
       "event_label": "佳能新品发布推迟至27年初大量机身镜头排队登场",
-      "timestamp_local": "2026-11-27T21:34:55+08:00",
-      "timestamp_utc": "2026-11-27T13:34:55+00:00",
-      "timestamp_sort": 1795786495.0,
-      "summary": "佳能新品发布推迟至27年初 大量机身镜头排队登场 新浪财经",
+      "timestamp_local": "2026-11-27T21:47:00+08:00",
+      "timestamp_utc": "2026-11-27T13:47:00+00:00",
+      "timestamp_sort": 1795787220.0,
+      "summary": "佳能新品发布推迟至27年初 大量机身镜头排队登场 驱动之家",
       "facts": {},
       "conflict": false,
       "confidence": 0.6,
       "sources": [
-        "https://finance.sina.com.cn/tech/discovery/2026-11-27/doc-inkaewtz3077620.shtml"
+        "https://news.mydrivers.com/1/1169/1169223.htm"
       ],
       "article_count": 1
     },
@@ -1974,13 +1981,28 @@
         "https://news.mydrivers.com/1/1169/1169315.htm"
       ],
       "article_count": 1
+    },
+    {
+      "node_id": "n_00eabed5ef49",
+      "event_label": "时隔24年佳能重返半导体arf光刻机市场",
+      "timestamp_local": "2026-11-28T21:01:42+08:00",
+      "timestamp_utc": "2026-11-28T13:01:42+00:00",
+      "timestamp_sort": 1795870902.0,
+      "summary": "时隔24年，佳能重返半导体ArF光刻机市场 东方财富",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://emwap.eastmoney.com/a/202611283942331489.html"
+      ],
+      "article_count": 1
     }
   ],
-  "updated_at": "2026-11-29T05:58:07.174889+08:00",
+  "updated_at": "2026-11-29T10:51:50.003304+08:00",
   "last_stats": {
-    "node_count": 88,
+    "node_count": 89,
     "conflict_nodes": 1,
-    "article_count": 91
+    "article_count": 92
   },
-  "articles_fingerprint": "73bd22be8776b112"
+  "articles_fingerprint": "5faeedbf1924cd8f"
 }
