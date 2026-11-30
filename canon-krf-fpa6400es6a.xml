@@ -6,7 +6,7 @@
     <atom:link href="https://ghaner.github.io/NewsTrackingFeedGitHubGenerater/canon-krf-fpa6400es6a.xml" rel="self" type="application/rss+xml"/>
     <description>追踪「佳能于2026年11月10日宣布12月上旬发售面向存储和逻辑芯片的KrF扫描式光刻机FPA-6400ES6a」这一事件的全部进展：官方参数（400片/小时、4.0nm套刻精度、700μm翘曲）、技术解读（不走EUV、套刻精度≠制程节点）、国产设备对照，以及A股光刻机与光学元件板块的股价走势影响。每个条目对应时间轴上的一个进展节点，含关键数据与来源链接。来源数据由 GitHub Actions 每小时增量更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 29 Nov 2026 02:51:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 01:44:15 +0000</lastBuildDate>
     <ttl>60</ttl>
     <item>
       <title>[2026-11-28] 时隔24年佳能重返半导体arf光刻机市场</title>
@@ -17,6 +17,14 @@
       <description><![CDATA[<div><p><b>时隔24年佳能重返半导体arf光刻机市场</b>　<span>2026-11-28</span></p><p>时隔24年，佳能重返半导体ArF光刻机市场 东方财富</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://emwap.eastmoney.com/a/202611283942331489.html</p></div>]]></description>
     </item>
     <item>
+      <title>[2026-11-28] 佳能r8markii轻量全画幅兼顾防抖连拍与4k短片</title>
+      <link>https://m.dtm.com.cn/news/202611/311957.html</link>
+      <guid isPermaLink="false">https://m.dtm.com.cn/news/202611/311957.html#n_7c4849e9b6eb</guid>
+      <pubDate>Sat, 28 Nov 2026 20:32:56 +0800</pubDate>
+      <category>事件进展</category>
+      <description><![CDATA[<div><p><b>佳能r8markii轻量全画幅兼顾防抖连拍与4k短片</b>　<span>2026-11-28</span></p><p>佳能R8 Mark II轻量全画幅兼顾防抖连拍与4K短片 天脉财经</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://m.dtm.com.cn/news/202611/311957.html</p></div>]]></description>
+    </item>
+    <item>
       <title>[2026-11-28] 4k短片与动态抓拍万元内轻量全画幅佳能r8markii</title>
       <link>https://news.mydrivers.com/1/1169/1169315.htm</link>
       <guid isPermaLink="false">https://news.mydrivers.com/1/1169/1169315.htm#n_36f8414218b9</guid>
@@ -25,20 +33,12 @@
       <description><![CDATA[<div><p><b>4k短片与动态抓拍万元内轻量全画幅佳能r8markii</b>　<span>2026-11-28</span></p><p>4K 短片与动态抓拍：万元内轻量全画幅佳能R8 Mark II 驱动之家</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://news.mydrivers.com/1/1169/1169315.htm</p></div>]]></description>
     </item>
     <item>
-      <title>[2026-11-28] 佳能r8markii轻量全画幅兼顾防抖连拍与4k短片</title>
-      <link>https://www.dtm.com.cn/news/202611/311957.html</link>
-      <guid isPermaLink="false">https://www.dtm.com.cn/news/202611/311957.html#n_7c4849e9b6eb</guid>
-      <pubDate>Sat, 28 Nov 2026 17:20:22 +0800</pubDate>
-      <category>事件进展</category>
-      <description><![CDATA[<div><p><b>佳能r8markii轻量全画幅兼顾防抖连拍与4k短片</b>　<span>2026-11-28</span></p><p>佳能R8 Mark II轻量全画幅兼顾防抖连拍与4K短片 www.dtm.com.cn</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://www.dtm.com.cn/news/202611/311957.html</p></div>]]></description>
-    </item>
-    <item>
       <title>[2026-11-28] 半导体重要动态neocloud融资收紧佳能重返arf与spacex卫星数据中心</title>
-      <link>https://news.futunn.com/post/1005899607/key-developments-in-semiconductors-tightened-financing-for-neoclouds-canon-s</link>
-      <guid isPermaLink="false">https://news.futunn.com/post/1005899607/key-developments-in-semiconductors-tightened-financing-for-neoclouds-canon-s#n_e5a157ca65b2</guid>
+      <link>https://www.moomoo.com/hans/news/post/1006057899</link>
+      <guid isPermaLink="false">https://www.moomoo.com/hans/news/post/1006057899#n_e5a157ca65b2</guid>
       <pubDate>Sat, 28 Nov 2026 11:40:59 +0800</pubDate>
       <category>事件进展</category>
-      <description><![CDATA[<div><p><b>半导体重要动态neocloud融资收紧佳能重返arf与spacex卫星数据中心</b>　<span>2026-11-28</span></p><p>半导体重要动态：Neocloud融资收紧、佳能重返ArF与SpaceX卫星数据中心 富途牛牛</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://news.futunn.com/post/1005899607/key-developments-in-semiconductors-tightened-financing-for-neoclouds-canon-s</p></div>]]></description>
+      <description><![CDATA[<div><p><b>半导体重要动态neocloud融资收紧佳能重返arf与spacex卫星数据中心</b>　<span>2026-11-28</span></p><p>半导体重要动态：Neocloud融资收紧、佳能重返ArF与SpaceX卫星数据中心 Moomoo</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://www.moomoo.com/hans/news/post/1006057899</p></div>]]></description>
     </item>
     <item>
       <title>[2026-11-28] 完美最新地址携手佳能开启智能影像时代</title>
@@ -90,11 +90,11 @@
     </item>
     <item>
       <title>[2026-11-27] 佳能再推arf干式扫描式光刻机新品</title>
-      <link>https://www.sohu.com/a/1107183477_121487107</link>
-      <guid isPermaLink="false">https://www.sohu.com/a/1107183477_121487107#n_0fcc28d3dc19</guid>
+      <link>https://m.sohu.com/a/1107183477_121487107?scm\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334</link>
+      <guid isPermaLink="false">https://m.sohu.com/a/1107183477_121487107?scm\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334#n_0fcc28d3dc19</guid>
       <pubDate>Fri, 27 Nov 2026 14:37:00 +0800</pubDate>
       <category>事件进展</category>
-      <description><![CDATA[<div><p><b>佳能再推arf干式扫描式光刻机新品</b>　<span>2026-11-27</span></p><p>佳能再推ArF干式扫描式光刻机新品！ Sohu</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://www.sohu.com/a/1107183477_121487107</p></div>]]></description>
+      <description><![CDATA[<div><p><b>佳能再推arf干式扫描式光刻机新品</b>　<span>2026-11-27</span></p><p>佳能再推ArF干式扫描式光刻机新品！ Sohu</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://m.sohu.com/a/1107183477_121487107?scm\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334</p></div>]]></description>
     </item>
     <item>
       <title>[2026-11-27] 行业财报三星电子苹果索尼松下佳能惠而浦等全球16大电子家电影像企业2026年第三季度业绩汇总电子工程专辑eetimeschina</title>

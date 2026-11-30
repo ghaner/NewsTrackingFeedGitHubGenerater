@@ -250,6 +250,13 @@
       "conflict_nodes": 0,
       "article_count": 150,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-11-30T09:44:15.738247+08:00",
+      "node_count": 144,
+      "conflict_nodes": 0,
+      "article_count": 150,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -3033,21 +3040,6 @@
       "article_count": 1
     },
     {
-      "node_id": "n_b04fc1230528",
-      "event_label": "微软否认与全美航班停飞事件有关",
-      "timestamp_local": "2026-11-24T18:56:47+08:00",
-      "timestamp_utc": "2026-11-24T10:56:47+00:00",
-      "timestamp_sort": 1795517807.0,
-      "summary": "微软否认与全美航班停飞事件有关 新浪新闻_手机新浪网",
-      "facts": {},
-      "conflict": false,
-      "confidence": 0.6,
-      "sources": [
-        "https://news.sina.cn/gj/2026-11-14/detail-iniyskvi3061908.d.html?vt\\\\u003d4\\\\u0026wm\\\\u003d2270_0549?stype\\\\u003d$\\\\u0026cid\\\\u003d56262\\\\u0026node_id\\\\u003d56262\\\\u0026wm\\\\u003d2270_0549?stype"
-      ],
-      "article_count": 1
-    },
-    {
       "node_id": "n_50b6291cf50e",
       "event_label": "一台路由器为何让全美航班停飞",
       "timestamp_local": "2026-11-25T06:12:36+08:00",
@@ -3091,13 +3083,28 @@
         "https://m.sohu.com/a/1106349393_121469653"
       ],
       "article_count": 1
+    },
+    {
+      "node_id": "n_b04fc1230528",
+      "event_label": "微软否认与全美航班停飞事件有关",
+      "timestamp_local": "2026-11-28T15:38:55+08:00",
+      "timestamp_utc": "2026-11-28T07:38:55+00:00",
+      "timestamp_sort": 1795851535.0,
+      "summary": "微软否认与全美航班停飞事件有关 新浪新闻_手机新浪网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://news.sina.cn/gj/2026-11-14/detail-iniyskvi3061908.d.html?oid\\\\u003d.zkv\\\\u0026vt\\\\u003d4"
+      ],
+      "article_count": 1
     }
   ],
-  "updated_at": "2026-11-28T22:49:59.109835+08:00",
+  "updated_at": "2026-11-30T09:44:15.738247+08:00",
   "last_stats": {
     "node_count": 144,
     "conflict_nodes": 0,
     "article_count": 150
   },
-  "articles_fingerprint": "4c0ba41eb8dc5732"
+  "articles_fingerprint": "98956c91e3033956"
 }

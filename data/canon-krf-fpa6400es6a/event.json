@@ -224,6 +224,13 @@
       "conflict_nodes": 1,
       "article_count": 92,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-11-30T09:44:14.973590+08:00",
+      "node_count": 89,
+      "conflict_nodes": 1,
+      "article_count": 92,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -1843,7 +1850,7 @@
       "conflict": false,
       "confidence": 0.6,
       "sources": [
-        "https://www.sohu.com/a/1107183477_121487107"
+        "https://m.sohu.com/a/1107183477_121487107?scm\\\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334"
       ],
       "article_count": 1
     },
@@ -1943,27 +1950,12 @@
       "timestamp_local": "2026-11-28T11:40:59+08:00",
       "timestamp_utc": "2026-11-28T03:40:59+00:00",
       "timestamp_sort": 1795837259.0,
-      "summary": "半导体重要动态：Neocloud融资收紧、佳能重返ArF与SpaceX卫星数据中心 富途牛牛",
+      "summary": "半导体重要动态：Neocloud融资收紧、佳能重返ArF与SpaceX卫星数据中心 Moomoo",
       "facts": {},
       "conflict": false,
       "confidence": 0.6,
       "sources": [
-        "https://news.futunn.com/post/1005899607/key-developments-in-semiconductors-tightened-financing-for-neoclouds-canon-s"
-      ],
-      "article_count": 1
-    },
-    {
-      "node_id": "n_7c4849e9b6eb",
-      "event_label": "佳能r8markii轻量全画幅兼顾防抖连拍与4k短片",
-      "timestamp_local": "2026-11-28T17:20:22+08:00",
-      "timestamp_utc": "2026-11-28T09:20:22+00:00",
-      "timestamp_sort": 1795857622.0,
-      "summary": "佳能R8 Mark II轻量全画幅兼顾防抖连拍与4K短片 www.dtm.com.cn",
-      "facts": {},
-      "conflict": false,
-      "confidence": 0.6,
-      "sources": [
-        "https://www.dtm.com.cn/news/202611/311957.html"
+        "https://www.moomoo.com/hans/news/post/1006057899"
       ],
       "article_count": 1
     },
@@ -1983,6 +1975,21 @@
       "article_count": 1
     },
     {
+      "node_id": "n_7c4849e9b6eb",
+      "event_label": "佳能r8markii轻量全画幅兼顾防抖连拍与4k短片",
+      "timestamp_local": "2026-11-28T20:32:56+08:00",
+      "timestamp_utc": "2026-11-28T12:32:56+00:00",
+      "timestamp_sort": 1795869176.0,
+      "summary": "佳能R8 Mark II轻量全画幅兼顾防抖连拍与4K短片 天脉财经",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://m.dtm.com.cn/news/202611/311957.html"
+      ],
+      "article_count": 1
+    },
+    {
       "node_id": "n_00eabed5ef49",
       "event_label": "时隔24年佳能重返半导体arf光刻机市场",
       "timestamp_local": "2026-11-28T21:01:42+08:00",
@@ -1998,11 +2005,11 @@
       "article_count": 1
     }
   ],
-  "updated_at": "2026-11-29T10:51:50.003304+08:00",
+  "updated_at": "2026-11-30T09:44:14.973590+08:00",
   "last_stats": {
     "node_count": 89,
     "conflict_nodes": 1,
     "article_count": 92
   },
-  "articles_fingerprint": "5faeedbf1924cd8f"
+  "articles_fingerprint": "d69480468acf0ab5"
 }
