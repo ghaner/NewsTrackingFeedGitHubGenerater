@@ -231,6 +231,13 @@
       "conflict_nodes": 1,
       "article_count": 92,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-11-30T18:51:25.834461+08:00",
+      "node_count": 96,
+      "conflict_nodes": 1,
+      "article_count": 99,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -2003,13 +2010,118 @@
         "https://emwap.eastmoney.com/a/202611283942331489.html"
       ],
       "article_count": 1
+    },
+    {
+      "node_id": "n_7f63b6345d33",
+      "event_label": "时隔24年佳能重返duv光刻机套刻精度4nm瞄准asml份额",
+      "timestamp_local": "2026-11-30T12:19:00+08:00",
+      "timestamp_utc": "2026-11-30T04:19:00+00:00",
+      "timestamp_sort": 1796012340.0,
+      "summary": "时隔 24 年！佳能重返 DUV光刻机，套刻精度 4 nm，瞄准 ASML 份额! 手机搜狐网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://m.sohu.com/a/1108270180_121207965?scm\\\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_7de0db653ac5",
+      "event_label": "时隔24年重返arfduv光刻机市场佳能新机精度4nm正面挑战asml",
+      "timestamp_local": "2026-11-30T13:21:47+08:00",
+      "timestamp_utc": "2026-11-30T05:21:47+00:00",
+      "timestamp_sort": 1796016107.0,
+      "summary": "时隔24年重返ArF DUV光刻机市场！佳能新机精度4nm：正面挑战ASML 新浪财经_金融信息服务商",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://finance.sina.cn/stock/jdts/2026-11-30/detail-inkanstk3643093.d.html?vt\\\\u003d4\\\\u0026cid\\\\u003d76993\\\\u0026node_id\\\\u003d76993"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_d4ec718741ae",
+      "event_label": "佳能600d套机镜头怎么样佳能600d套机性能评测",
+      "timestamp_local": "2026-11-30T13:36:34+08:00",
+      "timestamp_utc": "2026-11-30T05:36:34+00:00",
+      "timestamp_sort": 1796016994.0,
+      "summary": "佳能 600D 套机镜头怎么样？佳能 600D 套机性能评测 中华网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://m.tech.china.com/lieqi/20261130/11301987216.html"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_d2b8a0fbedae",
+      "event_label": "佳能ixus110is性能如何佳能ixus110is评测介绍",
+      "timestamp_local": "2026-11-30T15:19:32+08:00",
+      "timestamp_utc": "2026-11-30T07:19:32+00:00",
+      "timestamp_sort": 1796023172.0,
+      "summary": "佳能 IXUS110IS 性能如何？佳能 IXUS110IS 评测介绍 中华网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://tech.china.com/lieqi/20261130/11301987471.html"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_ff843b7355f0",
+      "event_label": "光刻机概念涨837主力资金净流入这些股",
+      "timestamp_local": "2026-11-30T16:59:48+08:00",
+      "timestamp_utc": "2026-11-30T08:59:48+00:00",
+      "timestamp_sort": 1796029188.0,
+      "summary": "光刻机概念涨8.37%，主力资金净流入这些股 证券之星",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9TWnZqbFgybWhKdWZmS0FZTDFkXzVGazFnaWZkS2dGRm8xWWpPNzBPdTg4ay1ZRm81WkNxVFYyXzNyRDlkVF9aUnNJNzdrWmhfd3FSREY3cHRjdmlVSHNqUlVB?oc=5"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_3b1546bc7f73",
+      "event_label": "佳能ixus95is怎么样佳能ixus95is镜头拆解介绍",
+      "timestamp_local": "2026-11-30T17:09:07+08:00",
+      "timestamp_utc": "2026-11-30T09:09:07+00:00",
+      "timestamp_sort": 1796029747.0,
+      "summary": "佳能 IXUS95IS 怎么样？佳能 IXUS95IS 镜头拆解介绍 中华网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ORTBVcGlVZUo1bnVEaUFpWEd4OS1pVzJqWFVoSVZqU1dqdWYydklxXzJnbl9yamtpSXNVWkQ0LVV4NW9rVVlHb2EwVkxZTXJOdm1Jd3lOeUMtSXpvTmxXbHNBRjloaXdyWHc?oc=5"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_00da30b528d4",
+      "event_label": "佳能g15怎么样佳能g15价格与说明书下载介绍",
+      "timestamp_local": "2026-11-30T17:11:03+08:00",
+      "timestamp_utc": "2026-11-30T09:11:03+00:00",
+      "timestamp_sort": 1796029863.0,
+      "summary": "佳能 G15 怎么样？佳能 G15 价格与说明书下载介绍 中华网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://m.tech.china.com/lieqi/20261130/11301987621.html"
+      ],
+      "article_count": 1
     }
   ],
-  "updated_at": "2026-11-30T09:44:14.973590+08:00",
+  "updated_at": "2026-11-30T18:51:25.834461+08:00",
   "last_stats": {
-    "node_count": 89,
+    "node_count": 96,
     "conflict_nodes": 1,
-    "article_count": 92
+    "article_count": 99
   },
-  "articles_fingerprint": "d69480468acf0ab5"
+  "articles_fingerprint": "b28772bf4f8478a5"
 }

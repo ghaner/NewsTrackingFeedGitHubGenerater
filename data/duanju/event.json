@@ -273,6 +273,13 @@
       "conflict_nodes": 1,
       "article_count": 70,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-11-30T18:51:25.922218+08:00",
+      "node_count": 71,
+      "conflict_nodes": 1,
+      "article_count": 72,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -1966,13 +1973,43 @@
         "https://finance.sina.cn/2026-11-29/detail-inkakyke4116354.d.html?vt\\\\u003d4"
       ],
       "article_count": 1
+    },
+    {
+      "node_id": "n_ddcdcbdb056b",
+      "event_label": "中国短剧席卷海外市场",
+      "timestamp_local": "2026-11-30T13:42:33+08:00",
+      "timestamp_utc": "2026-11-30T05:42:33+00:00",
+      "timestamp_sort": 1796017353.0,
+      "summary": "中国短剧，席卷海外市场 Jiemian.com",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://www.jiemian.com/article/15389925.html"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_34f04a41275a",
+      "event_label": "南威软件短剧出海提速渠道扩张与内容供给齐发力",
+      "timestamp_local": "2026-11-30T16:59:00+08:00",
+      "timestamp_utc": "2026-11-30T08:59:00+00:00",
+      "timestamp_sort": 1796029140.0,
+      "summary": "南威软件短剧“出海”提速 渠道扩张与内容供给齐发力 zqrb.cn",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "http://www.zqrb.cn/gscy/gongsi/2026-11-30/A1796027677766.html"
+      ],
+      "article_count": 1
     }
   ],
-  "updated_at": "2026-11-30T03:45:34.520402+08:00",
+  "updated_at": "2026-11-30T18:51:25.922218+08:00",
   "last_stats": {
-    "node_count": 69,
+    "node_count": 71,
     "conflict_nodes": 1,
-    "article_count": 70
+    "article_count": 72
   },
-  "articles_fingerprint": "5c8f9c1030ecbd31"
+  "articles_fingerprint": "af7a4a445c1ff2ab"
 }
