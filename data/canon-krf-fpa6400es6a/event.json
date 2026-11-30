@@ -238,6 +238,13 @@
       "conflict_nodes": 1,
       "article_count": 99,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-12-01T07:50:52.087481+08:00",
+      "node_count": 98,
+      "conflict_nodes": 1,
+      "article_count": 101,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -2012,12 +2019,27 @@
       "article_count": 1
     },
     {
+      "node_id": "n_8e08a1e60b58",
+      "event_label": "佳能新思科技rapidus携手开发2nm图像处理芯片",
+      "timestamp_local": "2026-11-30T10:06:48+08:00",
+      "timestamp_utc": "2026-11-30T02:06:48+00:00",
+      "timestamp_sort": 1796004408.0,
+      "summary": "佳能、新思科技、Rapidus携手开发2nm图像处理芯片 SEMI大半导体产业网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://www.semi.org.cn/news_details.html?id\\\\u003d6639"
+      ],
+      "article_count": 1
+    },
+    {
       "node_id": "n_7f63b6345d33",
       "event_label": "时隔24年佳能重返duv光刻机套刻精度4nm瞄准asml份额",
       "timestamp_local": "2026-11-30T12:19:00+08:00",
       "timestamp_utc": "2026-11-30T04:19:00+00:00",
       "timestamp_sort": 1796012340.0,
-      "summary": "时隔 24 年！佳能重返 DUV光刻机，套刻精度 4 nm，瞄准 ASML 份额! 手机搜狐网",
+      "summary": "时隔 24 年！佳能重返 DUV光刻机，套刻精度 4 nm，瞄准 ASML 份额! Sohu",
       "facts": {},
       "conflict": false,
       "confidence": 0.6,
@@ -2082,7 +2104,7 @@
       "conflict": false,
       "confidence": 0.6,
       "sources": [
-        "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9TWnZqbFgybWhKdWZmS0FZTDFkXzVGazFnaWZkS2dGRm8xWWpPNzBPdTg4ay1ZRm81WkNxVFYyXzNyRDlkVF9aUnNJNzdrWmhfd3FSREY3cHRjdmlVSHNqUlVB?oc=5"
+        "https://stock.stockstar.com/IG2026113000023211.shtml"
       ],
       "article_count": 1
     },
@@ -2097,7 +2119,7 @@
       "conflict": false,
       "confidence": 0.6,
       "sources": [
-        "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ORTBVcGlVZUo1bnVEaUFpWEd4OS1pVzJqWFVoSVZqU1dqdWYydklxXzJnbl9yamtpSXNVWkQ0LVV4NW9rVVlHb2EwVkxZTXJOdm1Jd3lOeUMtSXpvTmxXbHNBRjloaXdyWHc?oc=5"
+        "https://m.tech.china.com/shijiao/20261130/11301987590.html"
       ],
       "article_count": 1
     },
@@ -2115,13 +2137,28 @@
         "https://m.tech.china.com/lieqi/20261130/11301987621.html"
       ],
       "article_count": 1
+    },
+    {
+      "node_id": "n_e37fdaa7b355",
+      "event_label": "全筑股份10天8板光刻机概念涨幅居前丨强势个股",
+      "timestamp_local": "2026-11-30T18:54:00+08:00",
+      "timestamp_utc": "2026-11-30T10:54:00+00:00",
+      "timestamp_sort": 1796036040.0,
+      "summary": "全筑股份10天8板，光刻机概念涨幅居前丨强势个股 21财经",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://www.21jingji.com/article/20261130/herald/d86581e46dbf56646230a3db89b54f8d.html"
+      ],
+      "article_count": 1
     }
   ],
-  "updated_at": "2026-11-30T18:51:25.834461+08:00",
+  "updated_at": "2026-12-01T07:50:52.087481+08:00",
   "last_stats": {
-    "node_count": 96,
+    "node_count": 98,
     "conflict_nodes": 1,
-    "article_count": 99
+    "article_count": 101
   },
-  "articles_fingerprint": "b28772bf4f8478a5"
+  "articles_fingerprint": "ccfe5b208d059b84"
 }
