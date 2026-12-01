@@ -245,6 +245,13 @@
       "conflict_nodes": 1,
       "article_count": 101,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-12-01T21:23:59.204765+08:00",
+      "node_count": 102,
+      "conflict_nodes": 1,
+      "article_count": 105,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -2139,26 +2146,86 @@
       "article_count": 1
     },
     {
-      "node_id": "n_e37fdaa7b355",
-      "event_label": "全筑股份10天8板光刻机概念涨幅居前丨强势个股",
-      "timestamp_local": "2026-11-30T18:54:00+08:00",
-      "timestamp_utc": "2026-11-30T10:54:00+00:00",
-      "timestamp_sort": 1796036040.0,
-      "summary": "全筑股份10天8板，光刻机概念涨幅居前丨强势个股 21财经",
+      "node_id": "n_bcb2a8c0fe79",
+      "event_label": "雷神爱与雷霆mcu不是佳能吗archwebcomtw",
+      "timestamp_local": "2026-12-01T10:45:10+08:00",
+      "timestamp_utc": "2026-12-01T02:45:10+00:00",
+      "timestamp_sort": 1796093110.0,
+      "summary": "雷神：爱与雷霆 MCU 不是佳能吗？ arch-web.com.tw",
       "facts": {},
       "conflict": false,
       "confidence": 0.6,
       "sources": [
-        "https://www.21jingji.com/article/20261130/herald/d86581e46dbf56646230a3db89b54f8d.html"
+        "https://www.arch-web.com.tw/%E5%A8%9B%E6%A8%82/%E9%9B%B7%E7%A5%9E%EF%BC%9A%E7%88%B1%E4%B8%8E%E9%9B%B7%E9%9C%86-mcu-%E4%B8%8D%E6%98%AF%E4%BD%B3%E8%83%BD%E5%90%97%EF%BC%9F/727343/"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_335da7e7408e",
+      "event_label": "佳能40d怎么样佳能40d单反配置与拍摄体验介绍",
+      "timestamp_local": "2026-12-01T13:19:24+08:00",
+      "timestamp_utc": "2026-12-01T05:19:24+00:00",
+      "timestamp_sort": 1796102364.0,
+      "summary": "佳能 40D 怎么样？佳能 40D 单反配置与拍摄体验介绍 中华网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://tech.china.com/shijiao/20261201/12011987947.html"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_b8b878f151bf",
+      "event_label": "佳能ixus100is多少钱佳能ixus100is价格与评测",
+      "timestamp_local": "2026-12-01T14:03:57+08:00",
+      "timestamp_utc": "2026-12-01T06:03:57+00:00",
+      "timestamp_sort": 1796105037.0,
+      "summary": "佳能 IXUS100IS 多少钱？佳能 IXUS100IS 价格与评测 中华网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://tech.china.com/lieqi/20261201/12011988041.html"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_ffb0e8d3d7b3",
+      "event_label": "为打压国产光刻机佳能时隔24年又推新arf光刻机了",
+      "timestamp_local": "2026-12-01T17:57:11+08:00",
+      "timestamp_utc": "2026-12-01T09:57:11+00:00",
+      "timestamp_sort": 1796119031.0,
+      "summary": "为打压国产光刻机？佳能时隔24年，又推新ArF光刻机了 Sohu",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://m.sohu.com/a/1108935398_121097259?scm\\\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_e37fdaa7b355",
+      "event_label": "全筑股份10天8板光刻机概念涨幅居前丨强势个股",
+      "timestamp_local": "2026-12-01T19:57:19+08:00",
+      "timestamp_utc": "2026-12-01T11:57:19+00:00",
+      "timestamp_sort": 1796126239.0,
+      "summary": "全筑股份10天8板，光刻机概念涨幅居前丨强势个股 手机新浪网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://k.sina.com.cn/article_1651428902_626ece2602001m43o.html?from\\\\u003dfinance"
       ],
       "article_count": 1
     }
   ],
-  "updated_at": "2026-12-01T07:50:52.087481+08:00",
+  "updated_at": "2026-12-01T21:23:59.204765+08:00",
   "last_stats": {
-    "node_count": 98,
+    "node_count": 102,
     "conflict_nodes": 1,
-    "article_count": 101
+    "article_count": 105
   },
-  "articles_fingerprint": "ccfe5b208d059b84"
+  "articles_fingerprint": "bdeb0970a4fa26c8"
 }

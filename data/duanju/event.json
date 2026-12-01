@@ -280,6 +280,13 @@
       "conflict_nodes": 1,
       "article_count": 72,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-12-01T21:23:59.292875+08:00",
+      "node_count": 74,
+      "conflict_nodes": 1,
+      "article_count": 75,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -1960,6 +1967,21 @@
       "article_count": 1
     },
     {
+      "node_id": "n_50fc0b78950a",
+      "event_label": "南威软件海外短剧版图再扩16国苹果应用商店上线谷歌覆盖169国",
+      "timestamp_local": "2026-11-29T17:38:11+08:00",
+      "timestamp_utc": "2026-11-29T09:38:11+00:00",
+      "timestamp_sort": 1795945091.0,
+      "summary": "南威软件海外短剧版图再扩，16国苹果应用商店上线，谷歌覆盖169国 新浪财经",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://finance.sina.com.cn/roll/2026-11-29/doc-inkakyke4116354.shtml"
+      ],
+      "article_count": 1
+    },
+    {
       "node_id": "n_477db7bda45f",
       "event_label": "南威软件海外短剧版图再扩16国苹果应用商店上线谷歌覆盖169国googleplay印度出海东南亚新西兰手机新浪网",
       "timestamp_local": "2026-11-29T18:01:31+08:00",
@@ -2003,13 +2025,43 @@
         "http://www.zqrb.cn/gscy/gongsi/2026-11-30/A1796027677766.html"
       ],
       "article_count": 1
+    },
+    {
+      "node_id": "n_e284c72bad17",
+      "event_label": "2027短剧出海大屏为王",
+      "timestamp_local": "2026-12-01T09:01:00+08:00",
+      "timestamp_utc": "2026-12-01T01:01:00+00:00",
+      "timestamp_sort": 1796086860.0,
+      "summary": "2027,短剧出海,大屏为王 流媒体网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://lmtw.com/mzw/content/detail/id/260590/keyword_id/-1"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_81257a2e0956",
+      "event_label": "超预期今年海外短剧或达100亿美金ai短剧股最终谁能赚钱怎么赚钱",
+      "timestamp_local": "2026-12-01T14:33:56+08:00",
+      "timestamp_utc": "2026-12-01T06:33:56+00:00",
+      "timestamp_sort": 1796106836.0,
+      "summary": "超预期，今年海外短剧或达100亿美金，AI短剧股，最终谁能赚钱？怎么赚钱？ 白鲸出海",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://www.baijing.cn/article/57563"
+      ],
+      "article_count": 1
     }
   ],
-  "updated_at": "2026-11-30T18:51:25.922218+08:00",
+  "updated_at": "2026-12-01T21:23:59.292875+08:00",
   "last_stats": {
-    "node_count": 71,
+    "node_count": 74,
     "conflict_nodes": 1,
-    "article_count": 72
+    "article_count": 75
   },
-  "articles_fingerprint": "af7a4a445c1ff2ab"
+  "articles_fingerprint": "33a623e49777aaac"
 }

@@ -257,6 +257,13 @@
       "conflict_nodes": 0,
       "article_count": 150,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-12-01T21:23:59.670356+08:00",
+      "node_count": 146,
+      "conflict_nodes": 0,
+      "article_count": 152,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -3098,13 +3105,43 @@
         "https://news.sina.cn/gj/2026-11-14/detail-iniyskvi3061908.d.html?oid\\\\u003d.zkv\\\\u0026vt\\\\u003d4"
       ],
       "article_count": 1
+    },
+    {
+      "node_id": "n_0b0832bfdf6e",
+      "event_label": "一财主播说全美航班停飞调查结果出炉路由器不兼容叠加铜缆升级",
+      "timestamp_local": "2026-12-01T16:25:20+08:00",
+      "timestamp_utc": "2026-12-01T08:25:20+00:00",
+      "timestamp_sort": 1796113520.0,
+      "summary": "一财主播说 | 全美航班停飞调查结果出炉：路由器不兼容 叠加铜缆升级 第一财经",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://m.yicai.com/video/103462485.html"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_444db936f7f2",
+      "event_label": "全美航班停飞事件调查结果出炉美国联邦航空局的主要电信承包商l3哈里斯科技公司表示是路由器兼容性问题该公司声明称调查发现两种不同类型的网络路由器存在兼容性问题近期一条通信线路由铜缆升级为光纤后问题加剧触发大量信息涌入网络不堪",
+      "timestamp_local": "2026-12-01T16:46:39+08:00",
+      "timestamp_utc": "2026-12-01T08:46:39+00:00",
+      "timestamp_sort": 1796114799.0,
+      "summary": "全美航班停飞事件调查结果出炉。美国联邦航空局的主要电信承包商L3哈里斯科技公司表示，是路由器兼容性问题。该公司声明称，调查发现，两种不同类型的网络路由器存在兼容性问题，近期一条通信线路由铜缆升级为光纤后，问题加剧，触发大量信息涌入、网络不堪 Sohu",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://m.sohu.com/a/1108898814_114986?scm\\\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+      ],
+      "article_count": 1
     }
   ],
-  "updated_at": "2026-11-30T09:44:15.738247+08:00",
+  "updated_at": "2026-12-01T21:23:59.670356+08:00",
   "last_stats": {
-    "node_count": 144,
+    "node_count": 146,
     "conflict_nodes": 0,
-    "article_count": 150
+    "article_count": 152
   },
-  "articles_fingerprint": "98956c91e3033956"
+  "articles_fingerprint": "468309a528d38bab"
 }
