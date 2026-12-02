@@ -252,6 +252,13 @@
       "conflict_nodes": 1,
       "article_count": 105,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-12-02T20:07:19.131955+08:00",
+      "node_count": 106,
+      "conflict_nodes": 1,
+      "article_count": 109,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -2041,6 +2048,21 @@
       "article_count": 1
     },
     {
+      "node_id": "n_755b90a59878",
+      "event_label": "时隔24年重返duv光刻机市场佳能新机精度4nm正面挑战asml",
+      "timestamp_local": "2026-11-30T12:10:00+08:00",
+      "timestamp_utc": "2026-11-30T04:10:00+00:00",
+      "timestamp_sort": 1796011800.0,
+      "summary": "时隔24年重返DUV光刻机市场！佳能新机精度4nm：正面挑战ASML 驱动之家",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://news.mydrivers.com/1/1169/1169587.htm"
+      ],
+      "article_count": 1
+    },
+    {
       "node_id": "n_7f63b6345d33",
       "event_label": "时隔24年佳能重返duv光刻机套刻精度4nm瞄准asml份额",
       "timestamp_local": "2026-11-30T12:19:00+08:00",
@@ -2052,21 +2074,6 @@
       "confidence": 0.6,
       "sources": [
         "https://m.sohu.com/a/1108270180_121207965?scm\\\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334"
-      ],
-      "article_count": 1
-    },
-    {
-      "node_id": "n_7de0db653ac5",
-      "event_label": "时隔24年重返arfduv光刻机市场佳能新机精度4nm正面挑战asml",
-      "timestamp_local": "2026-11-30T13:21:47+08:00",
-      "timestamp_utc": "2026-11-30T05:21:47+00:00",
-      "timestamp_sort": 1796016107.0,
-      "summary": "时隔24年重返ArF DUV光刻机市场！佳能新机精度4nm：正面挑战ASML 新浪财经_金融信息服务商",
-      "facts": {},
-      "conflict": false,
-      "confidence": 0.6,
-      "sources": [
-        "https://finance.sina.cn/stock/jdts/2026-11-30/detail-inkanstk3643093.d.html?vt\\\\u003d4\\\\u0026cid\\\\u003d76993\\\\u0026node_id\\\\u003d76993"
       ],
       "article_count": 1
     },
@@ -2146,6 +2153,21 @@
       "article_count": 1
     },
     {
+      "node_id": "n_e37fdaa7b355",
+      "event_label": "全筑股份10天8板光刻机概念涨幅居前丨强势个股",
+      "timestamp_local": "2026-11-30T18:54:00+08:00",
+      "timestamp_utc": "2026-11-30T10:54:00+00:00",
+      "timestamp_sort": 1796036040.0,
+      "summary": "全筑股份10天8板，光刻机概念涨幅居前丨强势个股 21财经",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://www.21jingji.com/article/20261130/herald/d86581e46dbf56646230a3db89b54f8d.html"
+      ],
+      "article_count": 1
+    },
+    {
       "node_id": "n_bcb2a8c0fe79",
       "event_label": "雷神爱与雷霆mcu不是佳能吗archwebcomtw",
       "timestamp_local": "2026-12-01T10:45:10+08:00",
@@ -2206,26 +2228,71 @@
       "article_count": 1
     },
     {
-      "node_id": "n_e37fdaa7b355",
-      "event_label": "全筑股份10天8板光刻机概念涨幅居前丨强势个股",
-      "timestamp_local": "2026-12-01T19:57:19+08:00",
-      "timestamp_utc": "2026-12-01T11:57:19+00:00",
-      "timestamp_sort": 1796126239.0,
-      "summary": "全筑股份10天8板，光刻机概念涨幅居前丨强势个股 手机新浪网",
+      "node_id": "n_84cec20562f8",
+      "event_label": "冬日人像直出就靠它｜佳能eosr50新手友好",
+      "timestamp_local": "2026-12-01T21:32:57+08:00",
+      "timestamp_utc": "2026-12-01T13:32:57+00:00",
+      "timestamp_sort": 1796131977.0,
+      "summary": "冬日人像直出就靠它｜佳能EOS R50新手友好 Sohu",
       "facts": {},
       "conflict": false,
       "confidence": 0.6,
       "sources": [
-        "https://k.sina.com.cn/article_1651428902_626ece2602001m43o.html?from\\\\u003dfinance"
+        "https://m.sohu.com/a/1109005901_104421?scm\\\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_c21584490b3e",
+      "event_label": "佳能7d2参数怎么样佳能7d2相机参数详解介绍",
+      "timestamp_local": "2026-12-02T15:18:23+08:00",
+      "timestamp_utc": "2026-12-02T07:18:23+00:00",
+      "timestamp_sort": 1796195903.0,
+      "summary": "佳能 7D2 参数怎么样？佳能 7D2 相机参数详解介绍 中华网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://m.tech.china.com/lieqi/20261202/12021989066.html"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_df5c7c8a352b",
+      "event_label": "佳能650d怎么样佳能650d价格与使用体验评测",
+      "timestamp_local": "2026-12-02T17:00:27+08:00",
+      "timestamp_utc": "2026-12-02T09:00:27+00:00",
+      "timestamp_sort": 1796202027.0,
+      "summary": "佳能 650D 怎么样？佳能 650D 价格与使用体验评测 中华网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://m.tech.china.com/shijiao/20261202/12021989207.html"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_1537e9ecf305",
+      "event_label": "佳能a3300is怎么样佳能a3300is相机配置介绍",
+      "timestamp_local": "2026-12-02T17:19:27+08:00",
+      "timestamp_utc": "2026-12-02T09:19:27+00:00",
+      "timestamp_sort": 1796203167.0,
+      "summary": "佳能 A3300IS 怎么样？佳能 A3300IS 相机配置介绍 中华网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://tech.china.com/lieqi/20261202/12021989162.html"
       ],
       "article_count": 1
     }
   ],
-  "updated_at": "2026-12-01T21:23:59.204765+08:00",
+  "updated_at": "2026-12-02T20:07:19.131955+08:00",
   "last_stats": {
-    "node_count": 102,
+    "node_count": 106,
     "conflict_nodes": 1,
-    "article_count": 105
+    "article_count": 109
   },
-  "articles_fingerprint": "bdeb0970a4fa26c8"
+  "articles_fingerprint": "fa3ab0c723115cd8"
 }

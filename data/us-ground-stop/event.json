@@ -264,6 +264,13 @@
       "conflict_nodes": 0,
       "article_count": 152,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-12-02T20:07:19.688572+08:00",
+      "node_count": 147,
+      "conflict_nodes": 0,
+      "article_count": 153,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -3135,13 +3142,28 @@
         "https://m.sohu.com/a/1108898814_114986?scm\\\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334"
       ],
       "article_count": 1
+    },
+    {
+      "node_id": "n_f1301a9cd1e3",
+      "event_label": "美航空局安装新路由器引发故障致全美航班停飞事件",
+      "timestamp_local": "2026-12-02T18:25:39+08:00",
+      "timestamp_utc": "2026-12-02T10:25:39+00:00",
+      "timestamp_sort": 1796207139.0,
+      "summary": "美航空局：安装新路由器引发故障致全美航班停飞事件 凤凰网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://news.ifeng.com/c/8yX3A6howiv"
+      ],
+      "article_count": 1
     }
   ],
-  "updated_at": "2026-12-01T21:23:59.670356+08:00",
+  "updated_at": "2026-12-02T20:07:19.688572+08:00",
   "last_stats": {
-    "node_count": 146,
+    "node_count": 147,
     "conflict_nodes": 0,
-    "article_count": 152
+    "article_count": 153
   },
-  "articles_fingerprint": "468309a528d38bab"
+  "articles_fingerprint": "3186c88bd8ec3c75"
 }

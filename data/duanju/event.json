@@ -287,6 +287,13 @@
       "conflict_nodes": 1,
       "article_count": 75,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-12-02T20:07:19.246565+08:00",
+      "node_count": 75,
+      "conflict_nodes": 1,
+      "article_count": 76,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -2037,7 +2044,7 @@
       "conflict": false,
       "confidence": 0.6,
       "sources": [
-        "https://lmtw.com/mzw/content/detail/id/260590/keyword_id/-1"
+        "https://lmtw.com/mzw/content/detail/id/260590"
       ],
       "article_count": 1
     },
@@ -2055,13 +2062,28 @@
         "https://www.baijing.cn/article/57563"
       ],
       "article_count": 1
+    },
+    {
+      "node_id": "n_b7ff41a64944",
+      "event_label": "ai二创奥德赛老外也有自己的西游宇宙",
+      "timestamp_local": "2026-12-01T22:49:19+08:00",
+      "timestamp_utc": "2026-12-01T14:49:19+00:00",
+      "timestamp_sort": 1796136559.0,
+      "summary": "AI二创《奥德赛》：老外也有自己的《西游》宇宙 Sohu",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://m.sohu.com/a/1109021121_159592?scm\\\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+      ],
+      "article_count": 1
     }
   ],
-  "updated_at": "2026-12-01T21:23:59.292875+08:00",
+  "updated_at": "2026-12-02T20:07:19.246565+08:00",
   "last_stats": {
-    "node_count": 74,
+    "node_count": 75,
     "conflict_nodes": 1,
-    "article_count": 75
+    "article_count": 76
   },
-  "articles_fingerprint": "33a623e49777aaac"
+  "articles_fingerprint": "ea98a198990cd944"
 }

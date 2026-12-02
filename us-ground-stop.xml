@@ -6,8 +6,16 @@
     <atom:link href="https://ghaner.github.io/NewsTrackingFeedGitHubGenerater/us-ground-stop.xml" rel="self" type="application/rss+xml"/>
     <description>追踪「2026 年 11 月 13 日 FAA 因航路交通管制中心通信故障发布全美地面停飞令」这一事件的全部进展：停飞与解除时间、航班延误取消规模、航司改签豁免、欧洲赴美航班暂停、白宫与国会表态、故障根因调查、空管系统技术债与现代化拨款。每个条目对应时间轴上的一个进展节点，含关键数据与来源链接。来源数据由 GitHub Actions 每小时增量更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:23:59 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:07:19 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>[2026-12-02] 美航空局安装新路由器引发故障致全美航班停飞事件</title>
+      <link>https://news.ifeng.com/c/8yX3A6howiv</link>
+      <guid isPermaLink="false">https://news.ifeng.com/c/8yX3A6howiv#n_f1301a9cd1e3</guid>
+      <pubDate>Wed, 02 Dec 2026 18:25:39 +0800</pubDate>
+      <category>事件进展</category>
+      <description><![CDATA[<div><p><b>美航空局安装新路由器引发故障致全美航班停飞事件</b>　<span>2026-12-02</span></p><p>美航空局：安装新路由器引发故障致全美航班停飞事件 凤凰网</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://news.ifeng.com/c/8yX3A6howiv</p></div>]]></description>
+    </item>
     <item>
       <title>[2026-12-01] 全美航班停飞事件调查结果出炉美国联邦航空局的主要电信承包商l3哈里斯科技公司表示是路由器兼容性问题该公司声明称调查发现两种不同类型的网络路由器存在兼容性问题近期一条通信线路由铜缆升级为光纤后问题加剧触发大量信息涌入网络不堪</title>
       <link>https://m.sohu.com/a/1108898814_114986?scm\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334</link>
