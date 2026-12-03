@@ -259,6 +259,13 @@
       "conflict_nodes": 1,
       "article_count": 109,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-12-03T23:27:41.013947+08:00",
+      "node_count": 118,
+      "conflict_nodes": 1,
+      "article_count": 121,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -2286,13 +2293,193 @@
         "https://tech.china.com/lieqi/20261202/12021989162.html"
       ],
       "article_count": 1
+    },
+    {
+      "node_id": "n_e5e90817a707",
+      "event_label": "预算从5000到2万佳能微单相机如何选",
+      "timestamp_local": "2026-12-03T06:05:29+08:00",
+      "timestamp_utc": "2026-12-02T22:05:29+00:00",
+      "timestamp_sort": 1796249129.0,
+      "summary": "预算从5000到2万 佳能微单相机如何选 QQ News",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://news.qq.com/rain/a/20261203A04Q7700"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_2f609be052d3",
+      "event_label": "佳能新光刻机挑战asml",
+      "timestamp_local": "2026-12-03T07:28:03+08:00",
+      "timestamp_utc": "2026-12-02T23:28:03+00:00",
+      "timestamp_sort": 1796254083.0,
+      "summary": "佳能新光刻机，挑战ASML？ 手机新浪网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://k.sina.com.cn/article_1887344341_707e96d502001xwt2.html?from\\\\u003dsports\\\\u0026subch\\\\u003dosport"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_45f6670a6658",
+      "event_label": "5d2单反相机怎么样佳能5d2相机配置体验评测",
+      "timestamp_local": "2026-12-03T10:15:33+08:00",
+      "timestamp_utc": "2026-12-03T02:15:33+00:00",
+      "timestamp_sort": 1796264133.0,
+      "summary": "5D2 单反相机怎么样？佳能 5D2 相机配置体验评测 中华网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://tech.china.com/shijiao/20261203/12031989291.html"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_544bdc976906",
+      "event_label": "佳能60d配什么镜头好佳能60d镜头搭配选购推荐",
+      "timestamp_local": "2026-12-03T10:26:20+08:00",
+      "timestamp_utc": "2026-12-03T02:26:20+00:00",
+      "timestamp_sort": 1796264780.0,
+      "summary": "佳能 60D 配什么镜头好？佳能 60D 镜头搭配选购推荐 中华网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://tech.china.com/shijiao/20261203/12031989269.html"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_984c992c6058",
+      "event_label": "佳能50d怎么样佳能50d高像素相机影像体验评测",
+      "timestamp_local": "2026-12-03T10:34:41+08:00",
+      "timestamp_utc": "2026-12-03T02:34:41+00:00",
+      "timestamp_sort": 1796265281.0,
+      "summary": "佳能 50D 怎么样？佳能 50D 高像素相机影像体验评测 中华网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://tech.china.com/shijiao/20261203/12031989336.html"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_b36738460dc7",
+      "event_label": "半画幅升级全画幅选哪款佳能r8markii轻便全能人像直出",
+      "timestamp_local": "2026-12-03T10:37:00+08:00",
+      "timestamp_utc": "2026-12-03T02:37:00+00:00",
+      "timestamp_sort": 1796265420.0,
+      "summary": "半画幅升级全画幅选哪款 佳能R8 Mark II轻便全能 人像直出 驱动之家",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://news.mydrivers.com/1/1170/1170479.htm"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_3a57545f8f60",
+      "event_label": "面向暗光与动态记录佳能r8markii提供万元内高性价比选择",
+      "timestamp_local": "2026-12-03T10:37:00+08:00",
+      "timestamp_utc": "2026-12-03T02:37:00+00:00",
+      "timestamp_sort": 1796265420.0,
+      "summary": "面向暗光与动态记录 佳能R8 Mark II提供万元内高性价比选择 驱动之家",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://news.mydrivers.com/1/1170/1170477.htm"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_9d1af8a70d40",
+      "event_label": "光刻机概念走强百合花涨停",
+      "timestamp_local": "2026-12-03T10:54:08+08:00",
+      "timestamp_utc": "2026-12-03T02:54:08+00:00",
+      "timestamp_sort": 1796266448.0,
+      "summary": "光刻机概念走强，百合花涨停 证券之星",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "http://stock.stockstar.com/IG2026120300016400.shtml"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_0a8df1c2b884",
+      "event_label": "佳能r8markii拓展电影感创意短片与轻量直播应用",
+      "timestamp_local": "2026-12-03T11:38:57+08:00",
+      "timestamp_utc": "2026-12-03T03:38:57+00:00",
+      "timestamp_sort": 1796269137.0,
+      "summary": "佳能R8 Mark II拓展电影感创意短片与轻量直播应用 凤凰网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://hainan.ifeng.com/c/8yY7bTfW5pT"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_6206f9f25181",
+      "event_label": "佳能50d怎么样佳能50d相机参数与介绍",
+      "timestamp_local": "2026-12-03T12:32:54+08:00",
+      "timestamp_utc": "2026-12-03T04:32:54+00:00",
+      "timestamp_sort": 1796272374.0,
+      "summary": "佳能 50D 怎么样？佳能 50D 相机参数与介绍 中华网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://tech.china.com/lieqi/20261203/12031989642.html"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_90714a2a30ea",
+      "event_label": "午后光刻机概念股表现活跃张江高科快速拉升封涨停",
+      "timestamp_local": "2026-12-03T14:40:00+08:00",
+      "timestamp_utc": "2026-12-03T06:40:00+00:00",
+      "timestamp_sort": 1796280000.0,
+      "summary": "午后光刻机概念股表现活跃，张江高科快速拉升封涨停 中国基金报",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://www.chnfund.com/article/AR52d281aa-f9a2-c1ee-9735-3a254cabe645"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_06469ed9d44d",
+      "event_label": "马斯克豪掷400亿美元采购光刻机概念股梳理",
+      "timestamp_local": "2026-12-03T20:12:00+08:00",
+      "timestamp_utc": "2026-12-03T12:12:00+00:00",
+      "timestamp_sort": 1796299920.0,
+      "summary": "马斯克豪掷400亿美元采购？光刻机概念股梳理 21财经",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://www.21jingji.com/article/20261203/herald/08a602ca7754196f09f21c9f0089a762.html"
+      ],
+      "article_count": 1
     }
   ],
-  "updated_at": "2026-12-02T20:07:19.131955+08:00",
+  "updated_at": "2026-12-03T23:27:41.013947+08:00",
   "last_stats": {
-    "node_count": 106,
+    "node_count": 118,
     "conflict_nodes": 1,
-    "article_count": 109
+    "article_count": 121
   },
-  "articles_fingerprint": "fa3ab0c723115cd8"
+  "articles_fingerprint": "e1731d96b3bf02bf"
 }

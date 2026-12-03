@@ -294,6 +294,13 @@
       "conflict_nodes": 1,
       "article_count": 76,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-12-03T23:27:41.207139+08:00",
+      "node_count": 81,
+      "conflict_nodes": 1,
+      "article_count": 82,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -2051,9 +2058,9 @@
     {
       "node_id": "n_81257a2e0956",
       "event_label": "超预期今年海外短剧或达100亿美金ai短剧股最终谁能赚钱怎么赚钱",
-      "timestamp_local": "2026-12-01T14:33:56+08:00",
-      "timestamp_utc": "2026-12-01T06:33:56+00:00",
-      "timestamp_sort": 1796106836.0,
+      "timestamp_local": "2026-12-01T14:35:01+08:00",
+      "timestamp_utc": "2026-12-01T06:35:01+00:00",
+      "timestamp_sort": 1796106901.0,
       "summary": "超预期，今年海外短剧或达100亿美金，AI短剧股，最终谁能赚钱？怎么赚钱？ 白鲸出海",
       "facts": {},
       "conflict": false,
@@ -2077,13 +2084,103 @@
         "https://m.sohu.com/a/1109021121_159592?scm\\\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334"
       ],
       "article_count": 1
+    },
+    {
+      "node_id": "n_61adafbde8ed",
+      "event_label": "当ai压缩时间差从gta6到短剧出海谁在赚取等待的利润",
+      "timestamp_local": "2026-12-02T14:13:19+08:00",
+      "timestamp_utc": "2026-12-02T06:13:19+00:00",
+      "timestamp_sort": 1796191999.0,
+      "summary": "当AI压缩时间差：从GTA6到短剧出海，谁在赚取等待的利润？ Sohu",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://m.sohu.com/a/1109356817_122094386?scm\\\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_860b11770eee",
+      "event_label": "短剧出海盯上q5年底淡季or价值高地36氪",
+      "timestamp_local": "2026-12-02T19:38:00+08:00",
+      "timestamp_utc": "2026-12-02T11:38:00+00:00",
+      "timestamp_sort": 1796211480.0,
+      "summary": "短剧出海盯上Q5：年底淡季or价值高地？-36氪 www.36kr.com",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://www.36kr.com/p/4095888009779073"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_fcf5bf4c9db2",
+      "event_label": "ai短剧出海2026年爆发制作端转向ai平台集体押注巴西市场",
+      "timestamp_local": "2026-12-02T19:41:06+08:00",
+      "timestamp_utc": "2026-12-02T11:41:06+00:00",
+      "timestamp_sort": 1796211666.0,
+      "summary": "AI短剧出海2026年爆发：制作端转向AI，平台集体押注巴西市场 虎嗅网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://www.huxiu.com/article/4910358.html"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_48ee50628ed6",
+      "event_label": "经济日报刊文微短剧出海需提升产业能力",
+      "timestamp_local": "2026-12-03T07:08:00+08:00",
+      "timestamp_utc": "2026-12-02T23:08:00+00:00",
+      "timestamp_sort": 1796252880.0,
+      "summary": "经济日报刊文：微短剧出海需提升产业能力 ThePaper.cn",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://www.thepaper.cn/newsDetail_forward_34612983"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_4d02f7eb0052",
+      "event_label": "下载→meta短剧出海高潜市场机会分析",
+      "timestamp_local": "2026-12-03T12:27:00+08:00",
+      "timestamp_utc": "2026-12-03T04:27:00+00:00",
+      "timestamp_sort": 1796272020.0,
+      "summary": "下载→《Meta 短剧出海高潜市场机会分析》 流媒体网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://lmtw.com/mzw/content/detail/id/260671/keyword_id/-1"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_65d33ad31bd3",
+      "event_label": "深音·前海观察丨ai赋能短剧出海",
+      "timestamp_local": "2026-12-03T14:11:12+08:00",
+      "timestamp_utc": "2026-12-03T06:11:12+00:00",
+      "timestamp_sort": 1796278272.0,
+      "summary": "“深” 音·前海观察丨 AI 赋能短剧出海 央广网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://sz.cnr.cn/sy/20261203/t20261203_527891177.shtml"
+      ],
+      "article_count": 1
     }
   ],
-  "updated_at": "2026-12-02T20:07:19.246565+08:00",
+  "updated_at": "2026-12-03T23:27:41.207139+08:00",
   "last_stats": {
-    "node_count": 75,
+    "node_count": 81,
     "conflict_nodes": 1,
-    "article_count": 76
+    "article_count": 82
   },
-  "articles_fingerprint": "ea98a198990cd944"
+  "articles_fingerprint": "e7a34d7a4a9809f8"
 }
