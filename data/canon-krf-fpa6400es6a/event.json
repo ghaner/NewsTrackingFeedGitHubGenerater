@@ -266,6 +266,13 @@
       "conflict_nodes": 1,
       "article_count": 121,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-12-04T16:49:05.511499+08:00",
+      "node_count": 124,
+      "conflict_nodes": 1,
+      "article_count": 127,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -2160,21 +2167,6 @@
       "article_count": 1
     },
     {
-      "node_id": "n_e37fdaa7b355",
-      "event_label": "全筑股份10天8板光刻机概念涨幅居前丨强势个股",
-      "timestamp_local": "2026-11-30T18:54:00+08:00",
-      "timestamp_utc": "2026-11-30T10:54:00+00:00",
-      "timestamp_sort": 1796036040.0,
-      "summary": "全筑股份10天8板，光刻机概念涨幅居前丨强势个股 21财经",
-      "facts": {},
-      "conflict": false,
-      "confidence": 0.6,
-      "sources": [
-        "https://www.21jingji.com/article/20261130/herald/d86581e46dbf56646230a3db89b54f8d.html"
-      ],
-      "article_count": 1
-    },
-    {
       "node_id": "n_bcb2a8c0fe79",
       "event_label": "雷神爱与雷霆mcu不是佳能吗archwebcomtw",
       "timestamp_local": "2026-12-01T10:45:10+08:00",
@@ -2235,6 +2227,21 @@
       "article_count": 1
     },
     {
+      "node_id": "n_e37fdaa7b355",
+      "event_label": "全筑股份10天8板光刻机概念涨幅居前丨强势个股",
+      "timestamp_local": "2026-12-01T19:57:19+08:00",
+      "timestamp_utc": "2026-12-01T11:57:19+00:00",
+      "timestamp_sort": 1796126239.0,
+      "summary": "全筑股份10天8板，光刻机概念涨幅居前丨强势个股 手机新浪网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://k.sina.com.cn/article_1651428902_626ece2602001m43o.html?from\\\\u003dfinance"
+      ],
+      "article_count": 1
+    },
+    {
       "node_id": "n_84cec20562f8",
       "event_label": "冬日人像直出就靠它｜佳能eosr50新手友好",
       "timestamp_local": "2026-12-01T21:32:57+08:00",
@@ -2260,7 +2267,7 @@
       "conflict": false,
       "confidence": 0.6,
       "sources": [
-        "https://m.tech.china.com/lieqi/20261202/12021989066.html"
+        "https://tech.china.com/lieqi/20261202/12021989066.html"
       ],
       "article_count": 1
     },
@@ -2460,11 +2467,41 @@
       "article_count": 1
     },
     {
+      "node_id": "n_fe2d6687f616",
+      "event_label": "新浪网·",
+      "timestamp_local": "2026-12-03T19:00:00+08:00",
+      "timestamp_utc": "2026-12-03T11:00:00+00:00",
+      "timestamp_sort": 1796295600.0,
+      "summary": "新浪网· 新浪网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://www.sina.cn/news/detail/5372115660311001.html"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_fb604ac6a9ee",
+      "event_label": "马斯克拟大量采购光刻机光刻机概念股梳理",
+      "timestamp_local": "2026-12-03T19:45:00+08:00",
+      "timestamp_utc": "2026-12-03T11:45:00+00:00",
+      "timestamp_sort": 1796298300.0,
+      "summary": "马斯克拟大量采购光刻机，光刻机概念股梳理 财富号",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://caifuhao.eastmoney.com/news/20261203194550288788950"
+      ],
+      "article_count": 1
+    },
+    {
       "node_id": "n_06469ed9d44d",
       "event_label": "马斯克豪掷400亿美元采购光刻机概念股梳理",
-      "timestamp_local": "2026-12-03T20:12:00+08:00",
-      "timestamp_utc": "2026-12-03T12:12:00+00:00",
-      "timestamp_sort": 1796299920.0,
+      "timestamp_local": "2026-12-03T20:12:39+08:00",
+      "timestamp_utc": "2026-12-03T12:12:39+00:00",
+      "timestamp_sort": 1796299959.0,
       "summary": "马斯克豪掷400亿美元采购？光刻机概念股梳理 21财经",
       "facts": {},
       "conflict": false,
@@ -2473,13 +2510,73 @@
         "https://www.21jingji.com/article/20261203/herald/08a602ca7754196f09f21c9f0089a762.html"
       ],
       "article_count": 1
+    },
+    {
+      "node_id": "n_16ae17ff8bd7",
+      "event_label": "佳能g1x报价多少佳能g1x相机测评介绍",
+      "timestamp_local": "2026-12-04T11:06:12+08:00",
+      "timestamp_utc": "2026-12-04T03:06:12+00:00",
+      "timestamp_sort": 1796353572.0,
+      "summary": "佳能 G1X 报价多少？佳能 G1X 相机测评介绍 中华网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://tech.china.com/lieqi/20261204/12041990327.html"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_9f8f9d132145",
+      "event_label": "光刻机概念局部异动东方嘉盛直线涨停",
+      "timestamp_local": "2026-12-04T13:20:47+08:00",
+      "timestamp_utc": "2026-12-04T05:20:47+00:00",
+      "timestamp_sort": 1796361647.0,
+      "summary": "光刻机概念局部异动，东方嘉盛直线涨停 新浪网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://wap.cj.sina.cn/7x24/5258500"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_2abca93db418",
+      "event_label": "马斯克拟砸400亿美元采购euv光刻机概念股拉升东方嘉盛直线涨停",
+      "timestamp_local": "2026-12-04T13:30:00+08:00",
+      "timestamp_utc": "2026-12-04T05:30:00+00:00",
+      "timestamp_sort": 1796362200.0,
+      "summary": "马斯克拟砸400亿美元采购EUV，光刻机概念股拉升，东方嘉盛直线涨停 Sohu",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://m.sohu.com/a/1110298080_121157270?scm\\\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_5c0caea9e69d",
+      "event_label": "佳能sx210is怎么样小巧时尚相机参数评测",
+      "timestamp_local": "2026-12-04T14:50:05+08:00",
+      "timestamp_utc": "2026-12-04T06:50:05+00:00",
+      "timestamp_sort": 1796367005.0,
+      "summary": "佳能 SX210IS 怎么样？小巧时尚相机参数评测 中华网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://tech.china.com/lieqi/20261204/12041990685.html"
+      ],
+      "article_count": 1
     }
   ],
-  "updated_at": "2026-12-03T23:27:41.013947+08:00",
+  "updated_at": "2026-12-04T16:49:05.511499+08:00",
   "last_stats": {
-    "node_count": 118,
+    "node_count": 124,
     "conflict_nodes": 1,
-    "article_count": 121
+    "article_count": 127
   },
-  "articles_fingerprint": "e1731d96b3bf02bf"
+  "articles_fingerprint": "074929be4f8e6295"
 }

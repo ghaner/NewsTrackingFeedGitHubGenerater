@@ -301,6 +301,13 @@
       "conflict_nodes": 1,
       "article_count": 82,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-12-04T16:49:05.703046+08:00",
+      "node_count": 81,
+      "conflict_nodes": 1,
+      "article_count": 82,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -2101,17 +2108,17 @@
       "article_count": 1
     },
     {
-      "node_id": "n_860b11770eee",
-      "event_label": "短剧出海盯上q5年底淡季or价值高地36氪",
+      "node_id": "n_f9edb8245ba9",
+      "event_label": "短剧出海盯上q5年底淡季or价值高地",
       "timestamp_local": "2026-12-02T19:38:00+08:00",
       "timestamp_utc": "2026-12-02T11:38:00+00:00",
       "timestamp_sort": 1796211480.0,
-      "summary": "短剧出海盯上Q5：年底淡季or价值高地？-36氪 www.36kr.com",
+      "summary": "短剧出海盯上Q5：年底淡季or价值高地？ 36氪",
       "facts": {},
       "conflict": false,
       "confidence": 0.6,
       "sources": [
-        "https://www.36kr.com/p/4095888009779073"
+        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9HcDlCbkprU3VKdlZWSk9fYldMRnFYRjVRNUNPMlRyWUJDc19hQzA3dkRpaG9RV2Rvd2lFbTNyV3lMR1dYS2pwcFY0cExpdw?oc=5"
       ],
       "article_count": 1
     },
@@ -2151,7 +2158,7 @@
       "timestamp_local": "2026-12-03T12:27:00+08:00",
       "timestamp_utc": "2026-12-03T04:27:00+00:00",
       "timestamp_sort": 1796272020.0,
-      "summary": "下载→《Meta 短剧出海高潜市场机会分析》 流媒体网",
+      "summary": "下载→《Meta 短剧出海高潜市场机会分析》 今日流媒体",
       "facts": {},
       "conflict": false,
       "confidence": 0.6,
@@ -2176,11 +2183,11 @@
       "article_count": 1
     }
   ],
-  "updated_at": "2026-12-03T23:27:41.207139+08:00",
+  "updated_at": "2026-12-04T16:49:05.703046+08:00",
   "last_stats": {
     "node_count": 81,
     "conflict_nodes": 1,
     "article_count": 82
   },
-  "articles_fingerprint": "e7a34d7a4a9809f8"
+  "articles_fingerprint": "1c5a085b5f6e5a26"
 }
