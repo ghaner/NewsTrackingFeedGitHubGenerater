@@ -285,6 +285,13 @@
       "conflict_nodes": 0,
       "article_count": 154,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-12-05T01:36:28.723553+08:00",
+      "node_count": 148,
+      "conflict_nodes": 0,
+      "article_count": 154,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -3175,24 +3182,24 @@
     {
       "node_id": "n_fc7f43a9051c",
       "event_label": "全美航班停飞事件系路由器配置错误导致美交通部长承认失职",
-      "timestamp_local": "2026-12-03T21:27:43+08:00",
-      "timestamp_utc": "2026-12-03T13:27:43+00:00",
-      "timestamp_sort": 1796304463.0,
-      "summary": "全美航班停飞事件系路由器配置错误导致！美交通部长承认失职 东方财富",
+      "timestamp_local": "2026-12-03T13:21:55+08:00",
+      "timestamp_utc": "2026-12-03T05:21:55+00:00",
+      "timestamp_sort": 1796275315.0,
+      "summary": "全美航班停飞事件系路由器配置错误导致！美交通部长承认失职 Sohu",
       "facts": {},
       "conflict": false,
       "confidence": 0.6,
       "sources": [
-        "https://emwap.eastmoney.com/a/202612033946425410.html"
+        "https://www.sohu.com/a/1109791120_161795"
       ],
       "article_count": 1
     }
   ],
-  "updated_at": "2026-12-04T16:49:06.355988+08:00",
+  "updated_at": "2026-12-05T01:36:28.723553+08:00",
   "last_stats": {
     "node_count": 148,
     "conflict_nodes": 0,
     "article_count": 154
   },
-  "articles_fingerprint": "e29c25dd3420f5ac"
+  "articles_fingerprint": "3e1a0dd8d89da1a4"
 }

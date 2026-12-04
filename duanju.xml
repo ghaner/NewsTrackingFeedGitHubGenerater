@@ -6,8 +6,32 @@
     <atom:link href="https://ghaner.github.io/NewsTrackingFeedGitHubGenerater/duanju.xml" rel="self" type="application/rss+xml"/>
     <description>追踪「海外短剧付费应用前十榜单里，中国厂商拿下 9 席」这一事件的全部进展：榜单份额、平台合并、三季报盈利、监管与补贴、二级市场反应。每个条目对应时间轴上的一个进展节点，含关键数据与来源链接。来源数据由 GitHub Actions 每小时增量更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 08:49:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:36:28 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>[2026-12-04] 重庆老板杀入海外短剧9月狂揽14亿干到全球第二</title>
+      <link>https://www.cifnews.com/article/190529</link>
+      <guid isPermaLink="false">https://www.cifnews.com/article/190529#n_0d0334ab434a</guid>
+      <pubDate>Fri, 04 Dec 2026 16:42:31 +0800</pubDate>
+      <category>事件进展</category>
+      <description><![CDATA[<div><p><b>重庆老板杀入海外短剧9月狂揽14亿干到全球第二</b>　<span>2026-12-04</span></p><p>重庆老板杀入海外短剧，9月狂揽14亿，干到全球第二 雨果跨境</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://www.cifnews.com/article/190529</p></div>]]></description>
+    </item>
+    <item>
+      <title>[2026-12-04] 短剧出海卷到第二季在meta这套打法值得抄作业</title>
+      <link>https://www.baijing.cn/article/57616</link>
+      <guid isPermaLink="false">https://www.baijing.cn/article/57616#n_ff525292ec3a</guid>
+      <pubDate>Fri, 04 Dec 2026 15:09:19 +0800</pubDate>
+      <category>事件进展</category>
+      <description><![CDATA[<div><p><b>短剧出海卷到第二季在meta这套打法值得抄作业</b>　<span>2026-12-04</span></p><p>短剧出海卷到“第二季”，在Meta这套打法值得抄作业 白鲸出海</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://www.baijing.cn/article/57616</p></div>]]></description>
+    </item>
+    <item>
+      <title>[2026-12-03] 英法霸总端着鸡汤和粥ai短剧出海成本压至10万</title>
+      <link>https://t.cj.sina.cn/articles/view/7811161072/m1d194dbf003301s8e0?from\\u003dtech\\u0026vt\\u003d4</link>
+      <guid isPermaLink="false">https://t.cj.sina.cn/articles/view/7811161072/m1d194dbf003301s8e0?from\\u003dtech\\u0026vt\\u003d4#n_eb230618c5c7</guid>
+      <pubDate>Thu, 03 Dec 2026 19:33:28 +0800</pubDate>
+      <category>事件进展</category>
+      <description><![CDATA[<div><p><b>英法霸总端着鸡汤和粥ai短剧出海成本压至10万</b>　<span>2026-12-03</span></p><p>英法霸总端着鸡汤和粥 AI短剧出海成本压至10万 新浪网</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://t.cj.sina.cn/articles/view/7811161072/m1d194dbf003301s8e0?from\\u003dtech\\u0026vt\\u003d4</p></div>]]></description>
+    </item>
     <item>
       <title>[2026-12-03] 深音·前海观察丨ai赋能短剧出海</title>
       <link>https://sz.cnr.cn/sy/20261203/t20261203_527891177.shtml</link>
@@ -15,6 +39,14 @@
       <pubDate>Thu, 03 Dec 2026 14:11:12 +0800</pubDate>
       <category>事件进展</category>
       <description><![CDATA[<div><p><b>深音·前海观察丨ai赋能短剧出海</b>　<span>2026-12-03</span></p><p>“深” 音·前海观察丨 AI 赋能短剧出海 央广网</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://sz.cnr.cn/sy/20261203/t20261203_527891177.shtml</p></div>]]></description>
+    </item>
+    <item>
+      <title>[2026-12-03] ai短剧出海巴西人先上头了</title>
+      <link>https://www.thepaper.cn/newsDetail_forward_34610883</link>
+      <guid isPermaLink="false">https://www.thepaper.cn/newsDetail_forward_34610883#n_7f2abed700cb</guid>
+      <pubDate>Thu, 03 Dec 2026 14:08:38 +0800</pubDate>
+      <category>事件进展</category>
+      <description><![CDATA[<div><p><b>ai短剧出海巴西人先上头了</b>　<span>2026-12-03</span></p><p>AI短剧出海，巴西人先“上头了” ThePaper.cn</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://www.thepaper.cn/newsDetail_forward_34610883</p></div>]]></description>
     </item>
     <item>
       <title>[2026-12-03] 下载→meta短剧出海高潜市场机会分析</title>
@@ -26,11 +58,11 @@
     </item>
     <item>
       <title>[2026-12-03] 经济日报刊文微短剧出海需提升产业能力</title>
-      <link>https://www.thepaper.cn/newsDetail_forward_34612983</link>
-      <guid isPermaLink="false">https://www.thepaper.cn/newsDetail_forward_34612983#n_48ee50628ed6</guid>
+      <link>https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uWVdReWxjVW5iemZCUDZkS24xd0JJWldtWWY1UTA3S1R6X1FGZ1k2R0l2WV9acWtta1gtc2FpelZYbEx1NWJ1QzYtSU95OXFuZXE0U2puTi15RDUycDNqTQ?oc=5</link>
+      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uWVdReWxjVW5iemZCUDZkS24xd0JJWldtWWY1UTA3S1R6X1FGZ1k2R0l2WV9acWtta1gtc2FpelZYbEx1NWJ1QzYtSU95OXFuZXE0U2puTi15RDUycDNqTQ?oc=5#n_48ee50628ed6</guid>
       <pubDate>Thu, 03 Dec 2026 07:08:00 +0800</pubDate>
       <category>事件进展</category>
-      <description><![CDATA[<div><p><b>经济日报刊文微短剧出海需提升产业能力</b>　<span>2026-12-03</span></p><p>经济日报刊文：微短剧出海需提升产业能力 ThePaper.cn</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://www.thepaper.cn/newsDetail_forward_34612983</p></div>]]></description>
+      <description><![CDATA[<div><p><b>经济日报刊文微短剧出海需提升产业能力</b>　<span>2026-12-03</span></p><p>经济日报刊文：微短剧出海需提升产业能力 ThePaper.cn</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uWVdReWxjVW5iemZCUDZkS24xd0JJWldtWWY1UTA3S1R6X1FGZ1k2R0l2WV9acWtta1gtc2FpelZYbEx1NWJ1QzYtSU95OXFuZXE0U2puTi15RDUycDNqTQ?oc=5</p></div>]]></description>
     </item>
     <item>
       <title>[2026-12-02] ai短剧出海2026年爆发制作端转向ai平台集体押注巴西市场</title>
@@ -41,12 +73,12 @@
       <description><![CDATA[<div><p><b>ai短剧出海2026年爆发制作端转向ai平台集体押注巴西市场</b>　<span>2026-12-02</span></p><p>AI短剧出海2026年爆发：制作端转向AI，平台集体押注巴西市场 虎嗅网</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://www.huxiu.com/article/4910358.html</p></div>]]></description>
     </item>
     <item>
-      <title>[2026-12-02] 短剧出海盯上q5年底淡季or价值高地</title>
-      <link>https://news.google.com/rss/articles/CBMiTkFVX3lxTE9HcDlCbkprU3VKdlZWSk9fYldMRnFYRjVRNUNPMlRyWUJDc19hQzA3dkRpaG9RV2Rvd2lFbTNyV3lMR1dYS2pwcFY0cExpdw?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiTkFVX3lxTE9HcDlCbkprU3VKdlZWSk9fYldMRnFYRjVRNUNPMlRyWUJDc19hQzA3dkRpaG9RV2Rvd2lFbTNyV3lMR1dYS2pwcFY0cExpdw?oc=5#n_f9edb8245ba9</guid>
+      <title>[2026-12-02] 短剧出海盯上q5年底淡季or价值高地36氪</title>
+      <link>https://www.36kr.com/p/4095888009779073</link>
+      <guid isPermaLink="false">https://www.36kr.com/p/4095888009779073#n_860b11770eee</guid>
       <pubDate>Wed, 02 Dec 2026 19:38:00 +0800</pubDate>
       <category>事件进展</category>
-      <description><![CDATA[<div><p><b>短剧出海盯上q5年底淡季or价值高地</b>　<span>2026-12-02</span></p><p>短剧出海盯上Q5：年底淡季or价值高地？ 36氪</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://news.google.com/rss/articles/CBMiTkFVX3lxTE9HcDlCbkprU3VKdlZWSk9fYldMRnFYRjVRNUNPMlRyWUJDc19hQzA3dkRpaG9RV2Rvd2lFbTNyV3lMR1dYS2pwcFY0cExpdw?oc=5</p></div>]]></description>
+      <description><![CDATA[<div><p><b>短剧出海盯上q5年底淡季or价值高地36氪</b>　<span>2026-12-02</span></p><p>短剧出海盯上Q5：年底淡季or价值高地？-36氪 www.36kr.com</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://www.36kr.com/p/4095888009779073</p></div>]]></description>
     </item>
     <item>
       <title>[2026-12-02] 当ai压缩时间差从gta6到短剧出海谁在赚取等待的利润</title>
@@ -295,38 +327,6 @@
       <pubDate>Mon, 23 Nov 2026 23:05:00 +0800</pubDate>
       <category>事件进展</category>
       <description><![CDATA[<div><p><b>macygray计划通过reelshort微短剧推出下一张专辑</b>　<span>2026-11-23</span></p><p>Macy Gray计划通过ReelShort微短剧推出下一张专辑 Mezha.net</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://mezha.net/ch/news/mezha-e84e11e5e6b5f500150654c5_macy-gray-plans-to-release-next/</p></div>]]></description>
-    </item>
-    <item>
-      <title>[2026-11-23] ai短剧商业落地与geo启示麦芽传媒netshort的14亿营收与投流成本博弈httpszgeonet</title>
-      <link>https://zgeo.net/news/ai-short-drama-geo-insights-maita-netshort</link>
-      <guid isPermaLink="false">https://zgeo.net/news/ai-short-drama-geo-insights-maita-netshort#n_2a5f3c3f4950</guid>
-      <pubDate>Mon, 23 Nov 2026 22:21:33 +0800</pubDate>
-      <category>事件进展</category>
-      <description><![CDATA[<div><p><b>ai短剧商业落地与geo启示麦芽传媒netshort的14亿营收与投流成本博弈httpszgeonet</b>　<span>2026-11-23</span></p><p>AI短剧商业落地与GEO启示：麦芽传媒NetShort的14亿营收与投流成本博弈 https://zgeo.net/</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://zgeo.net/news/ai-short-drama-geo-insights-maita-netshort</p></div>]]></description>
-    </item>
-    <item>
-      <title>[2026-11-23] 拿下热榜第一这群同学跑通ai短剧出海最后一公里</title>
-      <link>https://ent.scol.com.cn/wh/202611/83361707.html</link>
-      <guid isPermaLink="false">https://ent.scol.com.cn/wh/202611/83361707.html#n_a6e7c060487d</guid>
-      <pubDate>Mon, 23 Nov 2026 16:08:35 +0800</pubDate>
-      <category>事件进展</category>
-      <description><![CDATA[<div><p><b>拿下热榜第一这群同学跑通ai短剧出海最后一公里</b>　<span>2026-11-23</span></p><p>拿下热榜第一，这群同学“跑通”AI短剧出海“最后一公里” 四川在线</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://ent.scol.com.cn/wh/202611/83361707.html</p></div>]]></description>
-    </item>
-    <item>
-      <title>[2026-11-23] 重庆80后卖ai短剧9个月狂入14亿</title>
-      <link>https://m.36kr.com/p/4082264265266308</link>
-      <guid isPermaLink="false">https://m.36kr.com/p/4082264265266308#n_035a534ba298</guid>
-      <pubDate>Mon, 23 Nov 2026 05:07:00 +0800</pubDate>
-      <category>事件进展</category>
-      <description><![CDATA[<div><p><b>重庆80后卖ai短剧9个月狂入14亿</b>　<span>2026-11-23</span></p><p>重庆80后卖AI短剧：9个月狂入14亿 36Kr</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://m.36kr.com/p/4082264265266308</p></div>]]></description>
-    </item>
-    <item>
-      <title>[2026-11-22] 短剧出海中国拿走93收入老外爱看为何不自己拍</title>
-      <link>https://m.sohu.com/a/1104919537_122094388?scm\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334</link>
-      <guid isPermaLink="false">https://m.sohu.com/a/1104919537_122094388?scm\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334#n_90447b0e97d1</guid>
-      <pubDate>Sun, 22 Nov 2026 19:40:00 +0800</pubDate>
-      <category>事件进展</category>
-      <description><![CDATA[<div><p><b>短剧出海中国拿走93收入老外爱看为何不自己拍</b>　<span>2026-11-22</span></p><p>短剧出海：中国拿走93%收入，老外爱看为何不自己拍？ Sohu</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://m.sohu.com/a/1104919537_122094388?scm\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334</p></div>]]></description>
     </item>
   </channel>
 </rss>

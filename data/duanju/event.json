@@ -308,6 +308,13 @@
       "conflict_nodes": 1,
       "article_count": 82,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-12-05T01:36:28.214071+08:00",
+      "node_count": 85,
+      "conflict_nodes": 1,
+      "article_count": 86,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -2108,17 +2115,17 @@
       "article_count": 1
     },
     {
-      "node_id": "n_f9edb8245ba9",
-      "event_label": "短剧出海盯上q5年底淡季or价值高地",
+      "node_id": "n_860b11770eee",
+      "event_label": "短剧出海盯上q5年底淡季or价值高地36氪",
       "timestamp_local": "2026-12-02T19:38:00+08:00",
       "timestamp_utc": "2026-12-02T11:38:00+00:00",
       "timestamp_sort": 1796211480.0,
-      "summary": "短剧出海盯上Q5：年底淡季or价值高地？ 36氪",
+      "summary": "短剧出海盯上Q5：年底淡季or价值高地？-36氪 www.36kr.com",
       "facts": {},
       "conflict": false,
       "confidence": 0.6,
       "sources": [
-        "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9HcDlCbkprU3VKdlZWSk9fYldMRnFYRjVRNUNPMlRyWUJDc19hQzA3dkRpaG9RV2Rvd2lFbTNyV3lMR1dYS2pwcFY0cExpdw?oc=5"
+        "https://www.36kr.com/p/4095888009779073"
       ],
       "article_count": 1
     },
@@ -2148,7 +2155,7 @@
       "conflict": false,
       "confidence": 0.6,
       "sources": [
-        "https://www.thepaper.cn/newsDetail_forward_34612983"
+        "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uWVdReWxjVW5iemZCUDZkS24xd0JJWldtWWY1UTA3S1R6X1FGZ1k2R0l2WV9acWtta1gtc2FpelZYbEx1NWJ1QzYtSU95OXFuZXE0U2puTi15RDUycDNqTQ?oc=5"
       ],
       "article_count": 1
     },
@@ -2168,6 +2175,21 @@
       "article_count": 1
     },
     {
+      "node_id": "n_7f2abed700cb",
+      "event_label": "ai短剧出海巴西人先上头了",
+      "timestamp_local": "2026-12-03T14:08:38+08:00",
+      "timestamp_utc": "2026-12-03T06:08:38+00:00",
+      "timestamp_sort": 1796278118.0,
+      "summary": "AI短剧出海，巴西人先“上头了” ThePaper.cn",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://www.thepaper.cn/newsDetail_forward_34610883"
+      ],
+      "article_count": 1
+    },
+    {
       "node_id": "n_65d33ad31bd3",
       "event_label": "深音·前海观察丨ai赋能短剧出海",
       "timestamp_local": "2026-12-03T14:11:12+08:00",
@@ -2181,13 +2203,58 @@
         "https://sz.cnr.cn/sy/20261203/t20261203_527891177.shtml"
       ],
       "article_count": 1
+    },
+    {
+      "node_id": "n_eb230618c5c7",
+      "event_label": "英法霸总端着鸡汤和粥ai短剧出海成本压至10万",
+      "timestamp_local": "2026-12-03T19:33:28+08:00",
+      "timestamp_utc": "2026-12-03T11:33:28+00:00",
+      "timestamp_sort": 1796297608.0,
+      "summary": "英法霸总端着鸡汤和粥 AI短剧出海成本压至10万 新浪网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://t.cj.sina.cn/articles/view/7811161072/m1d194dbf003301s8e0?from\\\\u003dtech\\\\u0026vt\\\\u003d4"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_ff525292ec3a",
+      "event_label": "短剧出海卷到第二季在meta这套打法值得抄作业",
+      "timestamp_local": "2026-12-04T15:09:19+08:00",
+      "timestamp_utc": "2026-12-04T07:09:19+00:00",
+      "timestamp_sort": 1796368159.0,
+      "summary": "短剧出海卷到“第二季”，在Meta这套打法值得抄作业 白鲸出海",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://www.baijing.cn/article/57616"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_0d0334ab434a",
+      "event_label": "重庆老板杀入海外短剧9月狂揽14亿干到全球第二",
+      "timestamp_local": "2026-12-04T16:42:31+08:00",
+      "timestamp_utc": "2026-12-04T08:42:31+00:00",
+      "timestamp_sort": 1796373751.0,
+      "summary": "重庆老板杀入海外短剧，9月狂揽14亿，干到全球第二 雨果跨境",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://www.cifnews.com/article/190529"
+      ],
+      "article_count": 1
     }
   ],
-  "updated_at": "2026-12-04T16:49:05.703046+08:00",
+  "updated_at": "2026-12-05T01:36:28.214071+08:00",
   "last_stats": {
-    "node_count": 81,
+    "node_count": 85,
     "conflict_nodes": 1,
-    "article_count": 82
+    "article_count": 86
   },
-  "articles_fingerprint": "1c5a085b5f6e5a26"
+  "articles_fingerprint": "8c2e2bc79b6fafe8"
 }
