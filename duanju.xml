@@ -6,7 +6,7 @@
     <atom:link href="https://ghaner.github.io/NewsTrackingFeedGitHubGenerater/duanju.xml" rel="self" type="application/rss+xml"/>
     <description>追踪「海外短剧付费应用前十榜单里，中国厂商拿下 9 席」这一事件的全部进展：榜单份额、平台合并、三季报盈利、监管与补贴、二级市场反应。每个条目对应时间轴上的一个进展节点，含关键数据与来源链接。来源数据由 GitHub Actions 每小时增量更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 17:36:28 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:25:47 +0000</lastBuildDate>
     <ttl>60</ttl>
     <item>
       <title>[2026-12-04] 重庆老板杀入海外短剧9月狂揽14亿干到全球第二</title>
@@ -20,7 +20,7 @@
       <title>[2026-12-04] 短剧出海卷到第二季在meta这套打法值得抄作业</title>
       <link>https://www.baijing.cn/article/57616</link>
       <guid isPermaLink="false">https://www.baijing.cn/article/57616#n_ff525292ec3a</guid>
-      <pubDate>Fri, 04 Dec 2026 15:09:19 +0800</pubDate>
+      <pubDate>Fri, 04 Dec 2026 15:09:23 +0800</pubDate>
       <category>事件进展</category>
       <description><![CDATA[<div><p><b>短剧出海卷到第二季在meta这套打法值得抄作业</b>　<span>2026-12-04</span></p><p>短剧出海卷到“第二季”，在Meta这套打法值得抄作业 白鲸出海</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://www.baijing.cn/article/57616</p></div>]]></description>
     </item>
@@ -57,12 +57,20 @@
       <description><![CDATA[<div><p><b>下载→meta短剧出海高潜市场机会分析</b>　<span>2026-12-03</span></p><p>下载→《Meta 短剧出海高潜市场机会分析》 今日流媒体</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://lmtw.com/mzw/content/detail/id/260671/keyword_id/-1</p></div>]]></description>
     </item>
     <item>
+      <title>[2026-12-03] 微短剧出海需提升产业能力观点评论</title>
+      <link>http://news.cnfol.com/guandianpinglun/20261203/32438182.shtml</link>
+      <guid isPermaLink="false">http://news.cnfol.com/guandianpinglun/20261203/32438182.shtml#n_1688e07d981c</guid>
+      <pubDate>Thu, 03 Dec 2026 08:13:08 +0800</pubDate>
+      <category>事件进展</category>
+      <description><![CDATA[<div><p><b>微短剧出海需提升产业能力观点评论</b>　<span>2026-12-03</span></p><p>微短剧出海需提升产业能力_观点评论 中金在线</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>http://news.cnfol.com/guandianpinglun/20261203/32438182.shtml</p></div>]]></description>
+    </item>
+    <item>
       <title>[2026-12-03] 经济日报刊文微短剧出海需提升产业能力</title>
-      <link>https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uWVdReWxjVW5iemZCUDZkS24xd0JJWldtWWY1UTA3S1R6X1FGZ1k2R0l2WV9acWtta1gtc2FpelZYbEx1NWJ1QzYtSU95OXFuZXE0U2puTi15RDUycDNqTQ?oc=5</link>
-      <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uWVdReWxjVW5iemZCUDZkS24xd0JJWldtWWY1UTA3S1R6X1FGZ1k2R0l2WV9acWtta1gtc2FpelZYbEx1NWJ1QzYtSU95OXFuZXE0U2puTi15RDUycDNqTQ?oc=5#n_48ee50628ed6</guid>
+      <link>https://www.thepaper.cn/newsDetail_forward_34612983</link>
+      <guid isPermaLink="false">https://www.thepaper.cn/newsDetail_forward_34612983#n_48ee50628ed6</guid>
       <pubDate>Thu, 03 Dec 2026 07:08:00 +0800</pubDate>
       <category>事件进展</category>
-      <description><![CDATA[<div><p><b>经济日报刊文微短剧出海需提升产业能力</b>　<span>2026-12-03</span></p><p>经济日报刊文：微短剧出海需提升产业能力 ThePaper.cn</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uWVdReWxjVW5iemZCUDZkS24xd0JJWldtWWY1UTA3S1R6X1FGZ1k2R0l2WV9acWtta1gtc2FpelZYbEx1NWJ1QzYtSU95OXFuZXE0U2puTi15RDUycDNqTQ?oc=5</p></div>]]></description>
+      <description><![CDATA[<div><p><b>经济日报刊文微短剧出海需提升产业能力</b>　<span>2026-12-03</span></p><p>经济日报刊文：微短剧出海需提升产业能力 ThePaper.cn</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://www.thepaper.cn/newsDetail_forward_34612983</p></div>]]></description>
     </item>
     <item>
       <title>[2026-12-02] ai短剧出海2026年爆发制作端转向ai平台集体押注巴西市场</title>
@@ -319,14 +327,6 @@
       <pubDate>Tue, 24 Nov 2026 08:23:44 +0800</pubDate>
       <category>事件进展</category>
       <description><![CDATA[<div><p><b>直播｜短剧出海20如何门槛更低作品更好1125元境咖哒×seedance×wan同台揭晓</b>　<span>2026-11-24</span></p><p>直播｜短剧出海 2.0:如何门槛更低、作品更好?11.25 元境咖哒 × Seedance × Wan 同台揭晓 加西网</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://www.westca.com/News/article/sid\\u003d1262974/%E7%9B%B4%E6%92%AD%EF%BD%9C%E7%9F%AD%E5%89%A7%E5%87%BA%E6%B5%B7_20%E5%A6%82%E4%BD%95%E9%97%A8%E6%A7%9B%E6%9B%B4%E4%BD%8E%E3%80%81%E4%BD%9C%E5%93%81%E6%9B%B4%E5%A5%BD1125_%E5%85%83%E5%A2%83%E5%92%96%E5%93%92_%C3%97_Seedance_%C3%97_Wan_%E5%90%8C%E5%8F%B0%E6%8F%AD%E6%99%93/lang\\u003dschinese.html</p></div>]]></description>
-    </item>
-    <item>
-      <title>[2026-11-23] macygray计划通过reelshort微短剧推出下一张专辑</title>
-      <link>https://mezha.net/ch/news/mezha-e84e11e5e6b5f500150654c5_macy-gray-plans-to-release-next/</link>
-      <guid isPermaLink="false">https://mezha.net/ch/news/mezha-e84e11e5e6b5f500150654c5_macy-gray-plans-to-release-next/#n_d5fb95bb5ced</guid>
-      <pubDate>Mon, 23 Nov 2026 23:05:00 +0800</pubDate>
-      <category>事件进展</category>
-      <description><![CDATA[<div><p><b>macygray计划通过reelshort微短剧推出下一张专辑</b>　<span>2026-11-23</span></p><p>Macy Gray计划通过ReelShort微短剧推出下一张专辑 Mezha.net</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://mezha.net/ch/news/mezha-e84e11e5e6b5f500150654c5_macy-gray-plans-to-release-next/</p></div>]]></description>
     </item>
   </channel>
 </rss>

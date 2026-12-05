@@ -315,6 +315,13 @@
       "conflict_nodes": 1,
       "article_count": 86,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-12-05T08:25:46.685739+08:00",
+      "node_count": 86,
+      "conflict_nodes": 1,
+      "article_count": 87,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -2155,7 +2162,22 @@
       "conflict": false,
       "confidence": 0.6,
       "sources": [
-        "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uWVdReWxjVW5iemZCUDZkS24xd0JJWldtWWY1UTA3S1R6X1FGZ1k2R0l2WV9acWtta1gtc2FpelZYbEx1NWJ1QzYtSU95OXFuZXE0U2puTi15RDUycDNqTQ?oc=5"
+        "https://www.thepaper.cn/newsDetail_forward_34612983"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_1688e07d981c",
+      "event_label": "微短剧出海需提升产业能力观点评论",
+      "timestamp_local": "2026-12-03T08:13:08+08:00",
+      "timestamp_utc": "2026-12-03T00:13:08+00:00",
+      "timestamp_sort": 1796256788.0,
+      "summary": "微短剧出海需提升产业能力_观点评论 中金在线",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "http://news.cnfol.com/guandianpinglun/20261203/32438182.shtml"
       ],
       "article_count": 1
     },
@@ -2222,9 +2244,9 @@
     {
       "node_id": "n_ff525292ec3a",
       "event_label": "短剧出海卷到第二季在meta这套打法值得抄作业",
-      "timestamp_local": "2026-12-04T15:09:19+08:00",
-      "timestamp_utc": "2026-12-04T07:09:19+00:00",
-      "timestamp_sort": 1796368159.0,
+      "timestamp_local": "2026-12-04T15:09:23+08:00",
+      "timestamp_utc": "2026-12-04T07:09:23+00:00",
+      "timestamp_sort": 1796368163.0,
       "summary": "短剧出海卷到“第二季”，在Meta这套打法值得抄作业 白鲸出海",
       "facts": {},
       "conflict": false,
@@ -2250,11 +2272,11 @@
       "article_count": 1
     }
   ],
-  "updated_at": "2026-12-05T01:36:28.214071+08:00",
+  "updated_at": "2026-12-05T08:25:46.685739+08:00",
   "last_stats": {
-    "node_count": 85,
+    "node_count": 86,
     "conflict_nodes": 1,
-    "article_count": 86
+    "article_count": 87
   },
-  "articles_fingerprint": "8c2e2bc79b6fafe8"
+  "articles_fingerprint": "b2ea515c4bb44865"
 }

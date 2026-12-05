@@ -292,6 +292,13 @@
       "conflict_nodes": 0,
       "article_count": 154,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-12-05T08:25:47.194873+08:00",
+      "node_count": 148,
+      "conflict_nodes": 0,
+      "article_count": 154,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -3075,21 +3082,6 @@
       "article_count": 1
     },
     {
-      "node_id": "n_50b6291cf50e",
-      "event_label": "一台路由器为何让全美航班停飞",
-      "timestamp_local": "2026-11-25T06:12:36+08:00",
-      "timestamp_utc": "2026-11-24T22:12:36+00:00",
-      "timestamp_sort": 1795558356.0,
-      "summary": "#一台路由器 为何让全美航班停飞# Sohu",
-      "facts": {},
-      "conflict": false,
-      "confidence": 0.6,
-      "sources": [
-        "https://m.sohu.com/xtopic/TURBeE5UQXhPRFUw?scm\\\\u003dthor.1992_13-103000-0_923.0-0.0-0-0-0-0.a2_5X142X453\\\\u0026spm\\\\u003dsmwp.home%2F5212002.fd-subject.5.1795541363071A5oXoZw_1467"
-      ],
-      "article_count": 1
-    },
-    {
       "node_id": "n_ee20db25f562",
       "event_label": "发布于美国",
       "timestamp_local": "2026-11-26T10:25:00+08:00",
@@ -3150,21 +3142,6 @@
       "article_count": 1
     },
     {
-      "node_id": "n_444db936f7f2",
-      "event_label": "全美航班停飞事件调查结果出炉美国联邦航空局的主要电信承包商l3哈里斯科技公司表示是路由器兼容性问题该公司声明称调查发现两种不同类型的网络路由器存在兼容性问题近期一条通信线路由铜缆升级为光纤后问题加剧触发大量信息涌入网络不堪",
-      "timestamp_local": "2026-12-01T16:46:39+08:00",
-      "timestamp_utc": "2026-12-01T08:46:39+00:00",
-      "timestamp_sort": 1796114799.0,
-      "summary": "全美航班停飞事件调查结果出炉。美国联邦航空局的主要电信承包商L3哈里斯科技公司表示，是路由器兼容性问题。该公司声明称，调查发现，两种不同类型的网络路由器存在兼容性问题，近期一条通信线路由铜缆升级为光纤后，问题加剧，触发大量信息涌入、网络不堪 Sohu",
-      "facts": {},
-      "conflict": false,
-      "confidence": 0.6,
-      "sources": [
-        "https://m.sohu.com/a/1108898814_114986?scm\\\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334"
-      ],
-      "article_count": 1
-    },
-    {
       "node_id": "n_f1301a9cd1e3",
       "event_label": "美航空局安装新路由器引发故障致全美航班停飞事件",
       "timestamp_local": "2026-12-02T19:19:54+08:00",
@@ -3193,13 +3170,43 @@
         "https://www.sohu.com/a/1109791120_161795"
       ],
       "article_count": 1
+    },
+    {
+      "node_id": "n_444db936f7f2",
+      "event_label": "全美航班停飞事件调查结果出炉美国联邦航空局的主要电信承包商l3哈里斯科技公司表示是路由器兼容性问题该公司声明称调查发现两种不同类型的网络路由器存在兼容性问题近期一条通信线路由铜缆升级为光纤后问题加剧触发大量信息涌入网络不堪",
+      "timestamp_local": "2026-12-04T12:47:24+08:00",
+      "timestamp_utc": "2026-12-04T04:47:24+00:00",
+      "timestamp_sort": 1796359644.0,
+      "summary": "全美航班停飞事件调查结果出炉。美国联邦航空局的主要电信承包商L3哈里斯科技公司表示，是路由器兼容性问题。该公司声明称，调查发现，两种不同类型的网络路由器存在兼容性问题，近期一条通信线路由铜缆升级为光纤后，问题加剧，触发大量信息涌入、网络不堪 Sohu",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://m.sohu.com/a/1108898814_114986"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_50b6291cf50e",
+      "event_label": "一台路由器为何让全美航班停飞",
+      "timestamp_local": "2026-12-04T20:44:51+08:00",
+      "timestamp_utc": "2026-12-04T12:44:51+00:00",
+      "timestamp_sort": 1796388291.0,
+      "summary": "#一台路由器 为何让全美航班停飞# Sohu",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://m.sohu.com/xtopic/TURBeE5UQXhPRFUw?scm\\\\u003dthor.1992_13-103000-0_923.0-0.0-0-0-0-0.a2_5X142X453\\\\u0026spm\\\\u003dsmwp.home%2F5212003.fd-subject.3.1794700801211A5oXoZw_1467"
+      ],
+      "article_count": 1
     }
   ],
-  "updated_at": "2026-12-05T01:36:28.723553+08:00",
+  "updated_at": "2026-12-05T08:25:47.194873+08:00",
   "last_stats": {
     "node_count": 148,
     "conflict_nodes": 0,
     "article_count": 154
   },
-  "articles_fingerprint": "3e1a0dd8d89da1a4"
+  "articles_fingerprint": "8007c0b4f8e00310"
 }
