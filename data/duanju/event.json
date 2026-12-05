@@ -322,6 +322,13 @@
       "conflict_nodes": 1,
       "article_count": 87,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-12-05T16:39:51.959941+08:00",
+      "node_count": 88,
+      "conflict_nodes": 1,
+      "article_count": 89,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -2270,13 +2277,43 @@
         "https://www.cifnews.com/article/190529"
       ],
       "article_count": 1
+    },
+    {
+      "node_id": "n_71b676bd9ef8",
+      "event_label": "海外短剧市场规模一年翻倍但头部赚钱更难了",
+      "timestamp_local": "2026-12-05T09:28:17+08:00",
+      "timestamp_utc": "2026-12-05T01:28:17+00:00",
+      "timestamp_sort": 1796434097.0,
+      "summary": "海外短剧市场规模一年翻倍，但头部赚钱“更难了”？ 第一财经",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://m.yicai.com/news/103469250.html"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_3c1f480095ae",
+      "event_label": "ai短剧崛起海外短剧市场逼近百亿美元",
+      "timestamp_local": "2026-12-05T10:32:40+08:00",
+      "timestamp_utc": "2026-12-05T02:32:40+00:00",
+      "timestamp_sort": 1796437960.0,
+      "summary": "AI短剧崛起，海外短剧市场逼近百亿美元 Sohu",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://m.sohu.com/a/1110684708_122094386?scm\\\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+      ],
+      "article_count": 1
     }
   ],
-  "updated_at": "2026-12-05T08:25:46.685739+08:00",
+  "updated_at": "2026-12-05T16:39:51.959941+08:00",
   "last_stats": {
-    "node_count": 86,
+    "node_count": 88,
     "conflict_nodes": 1,
-    "article_count": 87
+    "article_count": 89
   },
-  "articles_fingerprint": "b2ea515c4bb44865"
+  "articles_fingerprint": "9cbc4bcc49dd7cbc"
 }

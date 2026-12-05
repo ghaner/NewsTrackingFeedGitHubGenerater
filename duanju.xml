@@ -6,8 +6,24 @@
     <atom:link href="https://ghaner.github.io/NewsTrackingFeedGitHubGenerater/duanju.xml" rel="self" type="application/rss+xml"/>
     <description>追踪「海外短剧付费应用前十榜单里，中国厂商拿下 9 席」这一事件的全部进展：榜单份额、平台合并、三季报盈利、监管与补贴、二级市场反应。每个条目对应时间轴上的一个进展节点，含关键数据与来源链接。来源数据由 GitHub Actions 每小时增量更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 00:25:47 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:39:52 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>[2026-12-05] ai短剧崛起海外短剧市场逼近百亿美元</title>
+      <link>https://m.sohu.com/a/1110684708_122094386?scm\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334</link>
+      <guid isPermaLink="false">https://m.sohu.com/a/1110684708_122094386?scm\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334#n_3c1f480095ae</guid>
+      <pubDate>Sat, 05 Dec 2026 10:32:40 +0800</pubDate>
+      <category>事件进展</category>
+      <description><![CDATA[<div><p><b>ai短剧崛起海外短剧市场逼近百亿美元</b>　<span>2026-12-05</span></p><p>AI短剧崛起，海外短剧市场逼近百亿美元 Sohu</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://m.sohu.com/a/1110684708_122094386?scm\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334</p></div>]]></description>
+    </item>
+    <item>
+      <title>[2026-12-05] 海外短剧市场规模一年翻倍但头部赚钱更难了</title>
+      <link>https://m.yicai.com/news/103469250.html</link>
+      <guid isPermaLink="false">https://m.yicai.com/news/103469250.html#n_71b676bd9ef8</guid>
+      <pubDate>Sat, 05 Dec 2026 09:28:17 +0800</pubDate>
+      <category>事件进展</category>
+      <description><![CDATA[<div><p><b>海外短剧市场规模一年翻倍但头部赚钱更难了</b>　<span>2026-12-05</span></p><p>海外短剧市场规模一年翻倍，但头部赚钱“更难了”？ 第一财经</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://m.yicai.com/news/103469250.html</p></div>]]></description>
+    </item>
     <item>
       <title>[2026-12-04] 重庆老板杀入海外短剧9月狂揽14亿干到全球第二</title>
       <link>https://www.cifnews.com/article/190529</link>
@@ -311,22 +327,6 @@
       <pubDate>Tue, 24 Nov 2026 10:58:03 +0800</pubDate>
       <category>事件进展</category>
       <description><![CDATA[<div><p><b>在越南许多人工智能短片应用正在消失</b>　<span>2026-11-24</span></p><p>在越南，许多人工智能短片应用正在消失。 Vietnam.vn</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://www.vietnam.vn/zh-cn/nhieu-ung-dung-phim-ngan-ai-bien-mat-o-viet-nam</p></div>]]></description>
-    </item>
-    <item>
-      <title>[2026-11-24] 下载→2026海外短剧行业报告半年度</title>
-      <link>https://lmtw.com/mzw/content/detail/id/260384/keyword_id/-1</link>
-      <guid isPermaLink="false">https://lmtw.com/mzw/content/detail/id/260384/keyword_id/-1#n_950dd9dac335</guid>
-      <pubDate>Tue, 24 Nov 2026 10:27:00 +0800</pubDate>
-      <category>事件进展</category>
-      <description><![CDATA[<div><p><b>下载→2026海外短剧行业报告半年度</b>　<span>2026-11-24</span></p><p>下载→《2026海外短剧行业报告（半年度）》 今日流媒体</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://lmtw.com/mzw/content/detail/id/260384/keyword_id/-1</p></div>]]></description>
-    </item>
-    <item>
-      <title>[2026-11-24] 直播｜短剧出海20如何门槛更低作品更好1125元境咖哒×seedance×wan同台揭晓</title>
-      <link>https://www.westca.com/News/article/sid\\u003d1262974/%E7%9B%B4%E6%92%AD%EF%BD%9C%E7%9F%AD%E5%89%A7%E5%87%BA%E6%B5%B7_20%E5%A6%82%E4%BD%95%E9%97%A8%E6%A7%9B%E6%9B%B4%E4%BD%8E%E3%80%81%E4%BD%9C%E5%93%81%E6%9B%B4%E5%A5%BD1125_%E5%85%83%E5%A2%83%E5%92%96%E5%93%92_%C3%97_Seedance_%C3%97_Wan_%E5%90%8C%E5%8F%B0%E6%8F%AD%E6%99%93/lang\\u003dschinese.html</link>
-      <guid isPermaLink="false">https://www.westca.com/News/article/sid\\u003d1262974/%E7%9B%B4%E6%92%AD%EF%BD%9C%E7%9F%AD%E5%89%A7%E5%87%BA%E6%B5%B7_20%E5%A6%82%E4%BD%95%E9%97%A8%E6%A7%9B%E6%9B%B4%E4%BD%8E%E3%80%81%E4%BD%9C%E5%93%81%E6%9B%B4%E5%A5%BD1125_%E5%85%83%E5%A2%83%E5%92%96%E5%93%92_%C3%97_Seedance_%C3%97_Wan_%E5%90%8C%E5%8F%B0%E6%8F%AD%E6%99%93/lang\\u003dschinese.html#n_50d354874533</guid>
-      <pubDate>Tue, 24 Nov 2026 08:23:44 +0800</pubDate>
-      <category>事件进展</category>
-      <description><![CDATA[<div><p><b>直播｜短剧出海20如何门槛更低作品更好1125元境咖哒×seedance×wan同台揭晓</b>　<span>2026-11-24</span></p><p>直播｜短剧出海 2.0:如何门槛更低、作品更好?11.25 元境咖哒 × Seedance × Wan 同台揭晓 加西网</p><p><b>关键数据：</b>（该节点无结构化事实）</p><p>置信度 0.6 ｜ 冲突节点：否 ｜ 分类：事件进展</p><p><b>来源：</b>https://www.westca.com/News/article/sid\\u003d1262974/%E7%9B%B4%E6%92%AD%EF%BD%9C%E7%9F%AD%E5%89%A7%E5%87%BA%E6%B5%B7_20%E5%A6%82%E4%BD%95%E9%97%A8%E6%A7%9B%E6%9B%B4%E4%BD%8E%E3%80%81%E4%BD%9C%E5%93%81%E6%9B%B4%E5%A5%BD1125_%E5%85%83%E5%A2%83%E5%92%96%E5%93%92_%C3%97_Seedance_%C3%97_Wan_%E5%90%8C%E5%8F%B0%E6%8F%AD%E6%99%93/lang\\u003dschinese.html</p></div>]]></description>
     </item>
   </channel>
 </rss>
